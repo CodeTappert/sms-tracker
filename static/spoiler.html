@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Skill Spoiler Tracker</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #121212;
+            color: #e0e0e0;
+            padding: 20px;
+        }
+        h1 { color: #fff; text-align: center; margin-bottom: 30px; }
+        #container {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+            gap: 20px;
+            margin: 0 auto;
+        }
+        .card {
+            background: #1e1e1e;
+            border-radius: 12px;
+            padding: 18px;
+            border-top: 4px solid #444;
+            box-shadow: 0 6px 12px rgba(0,0,0,0.4);
+            transition: transform 0.2s;
+        }
+        .card:hover { transform: translateY(-3px); }
+        .card.unlocked { border-top-color: #4caf50; background: #1a2a1a; }
+        .card.locked { border-top-color: #f44336; }
+
+        .skill-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 12px;
+            border-bottom: 1px solid #333;
+            padding-bottom: 8px;
+        }
+        .skill-name { font-weight: bold; font-size: 1.2em; letter-spacing: 0.5px; }
+        .status-badge {
+            font-size: 0.7em;
+            padding: 3px 8px;
+            border-radius: 10px;
+            text-transform: uppercase;
+            font-weight: bold;
+        }
+        .unlocked .status-badge { background: #4caf50; color: white; }
+        .locked .status-badge { background: #f44336; color: white; }
+
+        .location-list { margin-top: 10px; }
+        .location-item {
+            background: #2a2a2a;
+            margin-bottom: 6px;
+            padding: 8px;
+            border-radius: 6px;
+            font-size: 0.9em;
+        }
+        .shine-name { color: #fff; font-weight: 500; display: block; }
+        .zone-name { color: #aaa; font-size: 0.85em; }
+        .no-mapping { color: #777; font-style: italic; font-size: 0.9em; }
+
+        .last-update { text-align: center; color: #666; font-size: 0.8em; margin-top: 40px; }
+    </style>
+</head>
+<body>
+
+<h1>Skill & Shine Spoiler</h1>
+<div id="container">Connecting to Dolphin...</div>
+<div class="last-update" id="timestamp"></div>
+
+<script>
+    async function updateTracker() {
+        try {
+            const response = await fetch('/api/spoiler');
+            if (!response.ok) throw new Error('API not available');
+
+            const rawData = await response.json();
+
+            // Group data by Skill Name
+            const grouped = rawData.reduce((acc, item) => {
+                if (!acc[item.skill_name]) {
+                    acc[item.skill_name] = {
+                        name: item.skill_name,
+                        has_skill: item.has_skill,
+                        shine_id: item.shine_id,
+                        locations: []
+                    };
+                }
+                if (item.is_mapped) {
+                    acc[item.skill_name].locations.push({
+                        shine: item.shine_name,
+                        zone: item.zone_name
+                    });
+                }
+                return acc;
+            }, {});
+
+            const container = document.getElementById('container');
+            container.innerHTML = Object.values(grouped).map(group => `
+                    <div class="card ${group.has_skill ? 'unlocked' : 'locked'}">
+                        <div class="skill-header">
+                            <div class="skill-name">${group.name.replace(/_/g, ' ')}</div>
+                            <div class="status-badge">${group.has_skill ? 'Obtained' : 'Locked'}</div>
+                        </div>
+
+                        <div class="location-list">
+                            ${group.locations.length > 0
+                ? group.locations.map(loc => `
+                                    <div class="location-item">
+                                        <span class="shine-name">✨ ${loc.shine}</span>
+                                        <span class="zone-name">📍 ${loc.zone}</span>
+                                    </div>
+                                `).join('')
+                : `<div class="no-mapping">No known mapping for ID: ${group.shine_id}</div>`
+            }
+                        </div>
+                    </div>
+                `).join('');
+
+            document.getElementById('timestamp').innerText = "Last Sync: " + new Date().toLocaleTimeString();
+        } catch (error) {
+            console.error("Fetch error:", error);
+            document.getElementById('container').innerHTML = `<p style="color:#f44336; text-align:center;">Error: API unreachable. Is the Go server running?</p>`;
+        }
+    }
+
+    updateTracker();
+    setInterval(updateTracker, 5000);
+</script>
+</body>
+</html>

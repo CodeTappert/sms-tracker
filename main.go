@@ -11,7 +11,10 @@ import (
 	"net"
 	"net/http"
 	"os"
+	"sort"
+	"syscall"
 	"time"
+	"unsafe"
 )
 
 // --- Configuration ---
@@ -393,12 +396,10 @@ func runMemoryScanner() {
 			}
 			fmt.Println("Successfully hooked to Dolphin!")
 		}
-		/*
-			oldSkills := dm.LastSkills
-			oldLocation := dm.CurrentLevel
-			oldEpisode := dm.CurrentEpisode
 
-		*/
+		oldSkills := dm.LastSkills
+		oldLocation := dm.CurrentLevel
+		oldEpisode := dm.CurrentEpisode
 
 		dm.SyncLocation()
 		s, err := dm.Read(ADDR_SKILLS, 23)
@@ -424,44 +425,41 @@ func runMemoryScanner() {
 		}
 
 		dm.LastSkills = s
-		// Commented out because its code for shineID Mapping i use for myself
-		/*
-			if oldSkills != nil {
-				if bytes.Equal(oldSkills, dm.LastSkills) == false {
-					// Log the difference (which skill we got basically) and the location we are in/where in
-					for i := 0; i < len(s); i++ {
-						if i < len(oldSkills) && oldSkills[i] != s[i] {
-							fmt.Printf("Skill %s changed from %d to %d\n", skillNames[i], oldSkills[i], s[i])
-							var foundShine bool
-							for j, zone := range currentWorld.Zones {
-								for _, shine := range zone.ShinesAvailable {
-									if shine.NumID == int(dm.ShineIDs[i]) {
-										fmt.Println("This is shineID", dm.ShineIDs[i], "which is linked to this skill, and total shines collected:", dm.GetTotalShines())
-										fmt.Printf("This shine is located in zone %s (%s) and is called %s\n", j, zone.Name, shine.Name)
-										foundShine = true
-										break
-									}
+
+		if oldSkills != nil {
+			if bytes.Equal(oldSkills, dm.LastSkills) == false {
+				// Log the difference (which skill we got basically) and the location we are in/where in
+				for i := 0; i < len(s); i++ {
+					if i < len(oldSkills) && oldSkills[i] != s[i] {
+						fmt.Printf("Skill %s changed from %d to %d\n", skillNames[i], oldSkills[i], s[i])
+						var foundShine bool
+						for j, zone := range currentWorld.Zones {
+							for _, shine := range zone.ShinesAvailable {
+								if shine.NumID == int(dm.ShineIDs[i]) {
+									fmt.Println("This is shineID", dm.ShineIDs[i], "which is linked to this skill, and total shines collected:", dm.GetTotalShines())
+									fmt.Printf("This shine is located in zone %s (%s) and is called %s\n", j, zone.Name, shine.Name)
+									foundShine = true
+									break
 								}
 							}
-							if !foundShine && string(s[i]) != "" {
-								msg := fmt.Sprintf("ID: %d | Level: %s | Ep: %s - ", dm.ShineIDs[i], dm.CurrentLevel, dm.CurrentEpisode)
-								msg += fmt.Sprintf("Old Location: %s | Old Episode: %s", oldLocation, oldEpisode)
-								fmt.Println("\n[!!!] MISSING MAPPING [!!!]")
-								fmt.Println("This is shineID", dm.ShineIDs[i], "which is linked to skill "+skillNames[i]+", and total shines collected:", dm.GetTotalShines())
-								fmt.Println(msg)
+						}
+						if !foundShine && string(s[i]) != "" {
+							msg := fmt.Sprintf("ID: %d | Level: %s | Ep: %s - ", dm.ShineIDs[i], dm.CurrentLevel, dm.CurrentEpisode)
+							msg += fmt.Sprintf("Old Location: %s | Old Episode: %s", oldLocation, oldEpisode)
+							fmt.Println("\n[!!!] MISSING MAPPING [!!!]")
+							fmt.Println("This is shineID", dm.ShineIDs[i], "which is linked to skill "+skillNames[i]+", and total shines collected:", dm.GetTotalShines())
+							fmt.Println(msg)
 
-								// Play sound (ASCII Bell)
-								fmt.Print("\a")
+							// Play sound (ASCII Bell)
+							fmt.Print("\a")
 
-								// Show Windows Popup
-								go ShowPopup("Missing Shine Mapping", "Found unmapped ID! Check console for details.")
-							}
+							// Show Windows Popup
+							go ShowPopup("Missing Shine Mapping", "Found unmapped ID! Check console for details.")
 						}
 					}
 				}
 			}
-
-		*/
+		}
 
 		dm.Seed, err = dm.ReadSeed()
 		if err != nil {
@@ -523,65 +521,61 @@ func main() {
 		}
 	})
 
-	// This endpoint is currently used for testing. in the future it should be used for a spoiler UI that tells you which shine will give you a ability
-	/*
-		// New Endpoint: Skill and Shine Mapping
-		http.HandleFunc("/api/spoiler", func(w http.ResponseWriter, r *http.Request) {
-			w.Header().Set("Content-Type", "application/json")
+	// New Endpoint: Skill and Shine Mapping
+	http.HandleFunc("/api/spoiler", func(w http.ResponseWriter, r *http.Request) {
+		w.Header().Set("Content-Type", "application/json")
 
-			if dm.LastSkills == nil || dm.ShineIDs == nil {
-				http.Error(w, "Memory data not yet available", http.StatusServiceUnavailable)
-				return
+		if dm.LastSkills == nil || dm.ShineIDs == nil {
+			http.Error(w, "Memory data not yet available", http.StatusServiceUnavailable)
+			return
+		}
+
+		mappings := make([]SkillMapping, 0)
+
+		for i, skill := range skillNames {
+			if i >= len(dm.LastSkills) || i >= len(dm.ShineIDs) {
+				break
 			}
 
-			mappings := make([]SkillMapping, 0)
+			baseMapping := SkillMapping{
+				SkillName:     skill,
+				HasSkill:      dm.LastSkills[i] != 0,
+				ShineID:       dm.ShineIDs[i],
+				IsMapped:      false,
+				OriginalIndex: i, // Store the index from skillNames
+			}
 
-			for i, skill := range skillNames {
-				if i >= len(dm.LastSkills) || i >= len(dm.ShineIDs) {
-					break
-				}
-
-				baseMapping := SkillMapping{
-					SkillName:     skill,
-					HasSkill:      dm.LastSkills[i] != 0,
-					ShineID:       dm.ShineIDs[i],
-					IsMapped:      false,
-					OriginalIndex: i, // Store the index from skillNames
-				}
-
-				foundAtLeastOne := false
-				for _, zone := range currentWorld.Zones {
-					for _, shine := range zone.ShinesAvailable {
-						if shine.NumID == int(baseMapping.ShineID) {
-							m := baseMapping
-							m.ShineName = shine.Name
-							m.ZoneName = zone.Name
-							m.IsMapped = true
-							mappings = append(mappings, m)
-							foundAtLeastOne = true
-						}
+			foundAtLeastOne := false
+			for _, zone := range currentWorld.Zones {
+				for _, shine := range zone.ShinesAvailable {
+					if shine.NumID == int(baseMapping.ShineID) {
+						m := baseMapping
+						m.ShineName = shine.Name
+						m.ZoneName = zone.Name
+						m.IsMapped = true
+						mappings = append(mappings, m)
+						foundAtLeastOne = true
 					}
 				}
-
-				if !foundAtLeastOne {
-					mappings = append(mappings, baseMapping)
-				}
 			}
 
-			// Sort: Primary by OriginalIndex, Secondary by ZoneName
-			sort.Slice(mappings, func(i, j int) bool {
-				if mappings[i].OriginalIndex != mappings[j].OriginalIndex {
-					return mappings[i].OriginalIndex < mappings[j].OriginalIndex
-				}
-				return mappings[i].ZoneName < mappings[j].ZoneName
-			})
-
-			if err := json.NewEncoder(w).Encode(mappings); err != nil {
-				http.Error(w, "Failed to encode skill mapping", http.StatusInternalServerError)
+			if !foundAtLeastOne {
+				mappings = append(mappings, baseMapping)
 			}
+		}
+
+		// Sort: Primary by OriginalIndex, Secondary by ZoneName
+		sort.Slice(mappings, func(i, j int) bool {
+			if mappings[i].OriginalIndex != mappings[j].OriginalIndex {
+				return mappings[i].OriginalIndex < mappings[j].OriginalIndex
+			}
+			return mappings[i].ZoneName < mappings[j].ZoneName
 		})
 
-	*/
+		if err := json.NewEncoder(w).Encode(mappings); err != nil {
+			http.Error(w, "Failed to encode skill mapping", http.StatusInternalServerError)
+		}
+	})
 
 	addr := fmt.Sprintf("localhost:%d", globalCfg.Port)
 	addrStr := []string{"localhost"}
@@ -627,7 +621,6 @@ func getLocalIPs() []string {
 	return ips
 }
 
-/*
 func ShowPopup(title, text string) {
 	var mod = syscall.NewLazyDLL("user32.dll")
 	var proc = mod.NewProc("MessageBoxW")
@@ -639,7 +632,6 @@ func ShowPopup(title, text string) {
 	// 0x00000030 = Icon Warning | 0x00000000 = OK button
 	proc.Call(0, uintptr(unsafe.Pointer(m)), uintptr(unsafe.Pointer(t)), 0x30)
 }
-*/
 
 func (d *DolphinHookManager) ReadSeed() (string, error) {
 	if !d.IsHooked {

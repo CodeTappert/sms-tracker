@@ -17,7 +17,9 @@
         {
           "id": "airport1_1",
           "name": "Episode Shine",
-          "num_id": 86
+          "num_id": 86,
+          "mem_byte": 10,
+          "mem_bit": 6
         }
       ],
       "blue_coin_ids": [],
@@ -29,7 +31,9 @@
         {
           "id": "bia_ex1_1",
           "name": "Episode Shine",
-          "num_id": 87
+          "num_id": 87,
+          "mem_byte": 10,
+          "mem_bit": 7
         }
       ],
       "blue_coin_ids": [],
@@ -42,6 +46,13 @@
           "id": "bianco0_1",
           "name": "Episode Shine",
           "num_id": 0
+        },
+        {
+          "id": "bianco_100",
+          "name": "100 Coin Shine",
+          "num_id": 9999,
+          "mem_byte": 12,
+          "mem_bit": 4
         }
       ],
       "blue_coin_ids": [
@@ -95,6 +106,13 @@
     "bianco2": {
       "name": "Bianco Hills: Episode 3: The Hillside Cave Secret",
       "shines_available": [
+        {
+          "id": "bianco_100",
+          "name": "100 Coin Shine",
+          "num_id": 9999,
+          "mem_byte": 12,
+          "mem_bit": 4
+        }
       ],
       "blue_coin_ids": [
         "170b2",
@@ -129,7 +147,16 @@
         {
           "id": "bianco3_1",
           "name": "Episode Shine",
-          "num_id": 3
+          "num_id": 3,
+          "mem_byte": 0,
+          "mem_bit": 3
+        },
+        {
+          "id": "bianco_100",
+          "name": "100 Coin Shine",
+          "num_id": 9999,
+          "mem_byte": 12,
+          "mem_bit": 4
         }
       ],
       "blue_coin_ids": [
@@ -167,7 +194,16 @@
         {
           "id": "bianco4_1",
           "name": "Episode Shine",
-          "num_id": 4
+          "num_id": 4,
+          "mem_byte": 0,
+          "mem_bit": 4
+        },
+        {
+          "id": "bianco_100",
+          "name": "100 Coin Shine",
+          "num_id": 9999,
+          "mem_byte": 12,
+          "mem_bit": 4
         }
       ],
       "blue_coin_ids": [
@@ -207,7 +243,16 @@
         {
           "id": "bianco5_1",
           "name": "Episode Shine",
-          "num_id": 7
+          "num_id": 7,
+          "mem_byte": 0,
+          "mem_bit": 7
+        },
+        {
+          "id": "bianco_100",
+          "name": "100 Coin Shine",
+          "num_id": 9999,
+          "mem_byte": 12,
+          "mem_bit": 4
         }
       ],
       "blue_coin_ids": [
@@ -259,7 +304,16 @@
         {
           "id": "bianco6_1",
           "name": "Episode Shine",
-          "num_id": 6
+          "num_id": 6,
+          "mem_byte": 0,
+          "mem_bit": 6
+        },
+        {
+          "id": "bianco_100",
+          "name": "100 Coin Shine",
+          "num_id": 9999,
+          "mem_byte": 12,
+          "mem_bit": 4
         }
       ],
       "blue_coin_ids": [
@@ -306,6 +360,13 @@
     "bianco7": {
       "name": "Bianco Hills: Episode 6: The Secret of the Dirty Lake",
       "shines_available": [
+        {
+          "id": "bianco_100",
+          "name": "100 Coin Shine",
+          "num_id": 9999,
+          "mem_byte": 12,
+          "mem_bit": 4
+        }
       ],
       "blue_coin_ids": [
         "170b2",
@@ -352,7 +413,9 @@
         {
           "id": "biancoBoss_1",
           "name": "Episode Shine",
-          "num_id": 1
+          "num_id": 1,
+          "mem_byte": 0,
+          "mem_bit": 1
         }
       ],
       "blue_coin_ids": [],
@@ -360,7 +423,15 @@
     },
     "casino0": {
       "name": "Sirena Beach: Casino Delfino Episode 4: The Secret of Casino Delfino",
-      "shines_available": [],
+      "shines_available": [
+        {
+          "id": "sirena_100",
+          "name": "100 Coin Shine",
+          "num_id": 9999,
+          "mem_byte": 13,
+          "mem_bit": 0
+        }
+      ],
       "blue_coin_ids": [
         "398b6",
         "399b7"
@@ -374,7 +445,15 @@
     },
     "casino1": {
       "name": "Sirena Beach: Casino Delfino Episode 5: King Boo Down Below",
-      "shines_available": [],
+      "shines_available": [
+        {
+          "id": "sirena_100",
+          "name": "100 Coin Shine",
+          "num_id": 9999,
+          "mem_byte": 13,
+          "mem_bit": 0
+        }
+      ],
       "blue_coin_ids": [
         "398b6",
         "399b7",
@@ -393,12 +472,16 @@
         {
           "id": "coro_ex0_1",
           "name": "Episode Shine",
-          "num_id": 5
+          "num_id": 5,
+          "mem_byte": 0,
+          "mem_bit": 5
         },
         {
           "id": "coro_ex0_2",
           "name": "Red Coin Shine",
-          "num_id": 9
+          "num_id": 9,
+          "mem_byte": 1,
+          "mem_bit": 1
         }
       ],
       "blue_coin_ids": [],
@@ -410,12 +493,16 @@
         {
           "id": "coro_ex1_1",
           "name": "Episode Shine",
-          "num_id": 2
+          "num_id": 2,
+          "mem_byte": 0,
+          "mem_bit": 2
         },
         {
           "id": "coro_ex1_2",
           "name": "Red Coin Shine",
-          "num_id": 8
+          "num_id": 8,
+          "mem_byte": 1,
+          "mem_bit": 0
         }
       ],
       "blue_coin_ids": [],
@@ -427,12 +514,16 @@
         {
           "id": "coro_ex2_1",
           "name": "Episode Shine",
-          "num_id": 13
+          "num_id": 13,
+          "mem_byte": 1,
+          "mem_bit": 5
         },
         {
           "id": "coro_ex2_2",
           "name": "Red Coin Shine",
-          "num_id": 18
+          "num_id": 18,
+          "mem_byte": 2,
+          "mem_bit": 2
         }
       ],
       "blue_coin_ids": [],
@@ -444,12 +535,16 @@
         {
           "id": "coro_ex4_1",
           "name": "Episode Shine",
-          "num_id": 31
+          "num_id": 31,
+          "mem_byte": 3,
+          "mem_bit": 7
         },
         {
           "id": "coro_ex4_2",
           "name": "Red Coin Shine",
-          "num_id": 9999
+          "num_id": 9999,
+          "mem_byte": 4,
+          "mem_bit": 6
         }
       ],
       "blue_coin_ids": [],
@@ -461,12 +556,16 @@
         {
           "id": "coro_ex5_1",
           "name": "Episode Shine",
-          "num_id": 41
+          "num_id": 41,
+          "mem_byte": 5,
+          "mem_bit": 1
         },
         {
           "id": "coro_ex5_2",
           "name": "Red Coin Shine",
-          "num_id": 9999
+          "num_id": 9999,
+          "mem_byte": 6,
+          "mem_bit": 0
         }
       ],
       "blue_coin_ids": [],
@@ -500,7 +599,9 @@
         {
           "id": "coronaBoss_1",
           "name": "Episode Shine",
-          "num_id": 9999
+          "num_id": 9999,
+          "mem_byte": 14,
+          "mem_bit": 7
         }
       ],
       "blue_coin_ids": [],
@@ -508,7 +609,15 @@
     },
     "delfino0": {
       "name": "Sirena Beach: Hotel Delfino Episode 2: The Hotel Lobby's Secret",
-      "shines_available": [],
+      "shines_available": [
+        {
+          "id": "sirena_100",
+          "name": "100 Coin Shine",
+          "num_id": 9999,
+          "mem_byte": 13,
+          "mem_bit": 0
+        }
+      ],
       "blue_coin_ids": [
         "392b0"
       ],
@@ -525,7 +634,16 @@
         {
           "id": "delfino1_1",
           "name": "Episode Shine",
-          "num_id": 42
+          "num_id": 42,
+          "mem_byte": 5,
+          "mem_bit": 2
+        },
+        {
+          "id": "sirena_100",
+          "name": "100 Coin Shine",
+          "num_id": 9999,
+          "mem_byte": 13,
+          "mem_bit": 0
         }
       ],
       "blue_coin_ids": [
@@ -542,7 +660,15 @@
     },
     "delfino2_4": {
       "name": "Sirena Beach: Hotel Delfino Episode 4: The Secret of Casino Delfino",
-      "shines_available": [],
+      "shines_available": [
+        {
+          "id": "sirena_100",
+          "name": "100 Coin Shine",
+          "num_id": 9999,
+          "mem_byte": 13,
+          "mem_bit": 0
+        }
+      ],
       "blue_coin_ids": [
         "376b0",
         "377b1",
@@ -564,7 +690,15 @@
     },
     "delfino2_5": {
       "name": "Sirena Beach: Hotel Delfino Episode 5: King Boo Down Below",
-      "shines_available": [],
+      "shines_available": [
+        {
+          "id": "sirena_100",
+          "name": "100 Coin Shine",
+          "num_id": 9999,
+          "mem_byte": 13,
+          "mem_bit": 0
+        }
+      ],
       "blue_coin_ids": [
         "376b0",
         "377b1",
@@ -590,7 +724,16 @@
         {
           "id": "delfino3_1",
           "name": "Episode Shine",
-          "num_id": 46
+          "num_id": 46,
+          "mem_byte": 5,
+          "mem_bit": 6
+        },
+        {
+          "id": "sirena_100",
+          "name": "100 Coin Shine",
+          "num_id": 9999,
+          "mem_byte": 13,
+          "mem_bit": 0
         }
       ],
       "blue_coin_ids": [
@@ -619,7 +762,16 @@
         {
           "id": "delfino4_1",
           "name": "Episode Shine",
-          "num_id": 47
+          "num_id": 47,
+          "mem_byte": 5,
+          "mem_bit": 7
+        },
+        {
+          "id": "sirena_100",
+          "name": "100 Coin Shine",
+          "num_id": 9999,
+          "mem_byte": 13,
+          "mem_bit": 0
         }
       ],
       "blue_coin_ids": [
@@ -648,7 +800,9 @@
         {
           "id": "delfinoBoss_1",
           "name": "Episode Shine",
-          "num_id": 44
+          "num_id": 44,
+          "mem_byte": 5,
+          "mem_bit": 4
         }
       ],
       "blue_coin_ids": [],
@@ -660,7 +814,9 @@
         {
           "id": "dolpic_ex0_1",
           "name": "Episode Shine",
-          "num_id": 9999
+          "num_id": 9999,
+          "mem_byte": 11,
+          "mem_bit": 0
         }
       ],
       "blue_coin_ids": [
@@ -674,52 +830,247 @@
         {
           "id": "beach_treasure",
           "name": "Beach Treasure",
-          "num_id": 117
+          "num_id": 117,
+          "mem_byte": 14,
+          "mem_bit": 5
         },
         {
           "id": "crate_1",
           "name": "Break the Crate (1)",
-          "num_id": 94
+          "num_id": 94,
+          "mem_byte": 11,
+          "mem_bit": 6
         },
         {
           "id": "crate_2",
           "name": "Break the Crate (2)",
-          "num_id": 95
+          "num_id": 95,
+          "mem_byte": 11,
+          "mem_bit": 7
         },
         {
           "id": "chuckster_toss",
           "name": "Chuckster Toss to Shine",
-          "num_id": 98
+          "num_id": 98,
+          "mem_byte": 12,
+          "mem_bit": 2
         },
         {
           "id": "western_bell",
           "name": "Clear Western Bell",
-          "num_id": 96
+          "num_id": 96,
+          "mem_byte": 12,
+          "mem_bit": 0
         },
         {
           "id": "eastern_bell",
           "name": "Clear Eastern Bell",
-          "num_id": 97
+          "num_id": 97,
+          "mem_byte": 12,
+          "mem_bit": 1
         },
         {
           "id": "gold_bird",
           "name": "Gold Bird",
-          "num_id": 118
+          "num_id": 118,
+          "mem_byte": 14,
+          "mem_bit": 6
         },
         {
           "id": "turbo_nozzle_break",
           "name": "Turbo Nozzle Western Tower",
-          "num_id": 9999
+          "num_id": 9999,
+          "mem_byte": 14,
+          "mem_bit": 4
         },
         {
           "id": "lighthouse_shine",
           "name": "Lighthouse Shine",
-          "num_id": 93
+          "num_id": 93,
+          "mem_byte": 8,
+          "mem_bit": 5
         },
         {
           "id": "shinegate_clear",
           "name": "Shine Gate Clear",
-          "num_id": 99
+          "num_id": 99,
+          "mem_byte": 12,
+          "mem_bit": 3
+        },
+        {
+          "id": "blue_coin_trade_1",
+          "name": "blue_coin_shine_1",
+          "num_id": 9999,
+          "mem_byte": 8,
+          "mem_bit": 6
+        },
+        {
+          "id": "blue_coin_trade_2",
+          "name": "blue_coin_shine_2",
+          "num_id": 9999,
+          "mem_byte": 8,
+          "mem_bit": 7
+        },
+        {
+          "id": "blue_coin_trade_3",
+          "name": "blue_coin_shine_3",
+          "num_id": 9999,
+          "mem_byte": 9,
+          "mem_bit": 0
+        },
+        {
+          "id": "blue_coin_trade_4",
+          "name": "blue_coin_shine_4",
+          "num_id": 9999,
+          "mem_byte": 9,
+          "mem_bit": 1
+        },
+        {
+          "id": "blue_coin_trade_5",
+          "name": "blue_coin_shine_5",
+          "num_id": 9999,
+          "mem_byte": 9,
+          "mem_bit": 2
+        },
+        {
+          "id": "blue_coin_trade_6",
+          "name": "blue_coin_shine_6",
+          "num_id": 9999,
+          "mem_byte": 9,
+          "mem_bit": 3
+        },
+        {
+          "id": "blue_coin_trade_7",
+          "name": "blue_coin_shine_7",
+          "num_id": 9999,
+          "mem_byte": 9,
+          "mem_bit": 4
+        },
+        {
+          "id": "blue_coin_trade_8",
+          "name": "blue_coin_shine_8",
+          "num_id": 9999,
+          "mem_byte": 9,
+          "mem_bit": 5
+        },
+        {
+          "id": "blue_coin_trade_9",
+          "name": "blue_coin_shine_9",
+          "num_id": 9999,
+          "mem_byte": 9,
+          "mem_bit": 6
+        },
+        {
+          "id": "blue_coin_trade_10",
+          "name": "blue_coin_shine_10",
+          "num_id": 9999,
+          "mem_byte": 9,
+          "mem_bit": 7
+        },
+        {
+          "id": "blue_coin_trade_11",
+          "name": "blue_coin_shine_11",
+          "num_id": 9999,
+          "mem_byte": 10,
+          "mem_bit": 0
+        },
+        {
+          "id": "blue_coin_trade_12",
+          "name": "blue_coin_shine_12",
+          "num_id": 9999,
+          "mem_byte": 10,
+          "mem_bit": 1
+        },
+        {
+          "id": "blue_coin_trade_13",
+          "name": "blue_coin_shine_13",
+          "num_id": 9999,
+          "mem_byte": 10,
+          "mem_bit": 2
+        },
+        {
+          "id": "blue_coin_trade_14",
+          "name": "blue_coin_shine_14",
+          "num_id": 9999,
+          "mem_byte": 10,
+          "mem_bit": 3
+        },
+        {
+          "id": "blue_coin_trade_15",
+          "name": "blue_coin_shine_15",
+          "num_id": 9999,
+          "mem_byte": 10,
+          "mem_bit": 4
+        },
+        {
+          "id": "blue_coin_trade_16",
+          "name": "blue_coin_shine_16",
+          "num_id": 9999,
+          "mem_byte": 10,
+          "mem_bit": 5
+        },
+        {
+          "id": "blue_coin_trade_17",
+          "name": "blue_coin_shine_17",
+          "num_id": 9999,
+          "mem_byte": 13,
+          "mem_bit": 4
+        },
+        {
+          "id": "blue_coin_trade_18",
+          "name": "blue_coin_shine_18",
+          "num_id": 9999,
+          "mem_byte": 13,
+          "mem_bit": 5
+        },
+        {
+          "id": "blue_coin_trade_19",
+          "name": "blue_coin_shine_19",
+          "num_id": 9999,
+          "mem_byte": 13,
+          "mem_bit": 6
+        },
+        {
+          "id": "blue_coin_trade_20",
+          "name": "blue_coin_shine_20",
+          "num_id": 9999,
+          "mem_byte": 13,
+          "mem_bit": 7
+        },
+        {
+          "id": "blue_coin_trade_21",
+          "name": "blue_coin_shine_21",
+          "num_id": 9999,
+          "mem_byte": 14,
+          "mem_bit": 0
+        },
+        {
+          "id": "blue_coin_trade_22",
+          "name": "blue_coin_shine_22",
+          "num_id": 9999,
+          "mem_byte": 14,
+          "mem_bit": 1
+        },
+        {
+          "id": "blue_coin_trade_23",
+          "name": "blue_coin_shine_23",
+          "num_id": 9999,
+          "mem_byte": 14,
+          "mem_bit": 2
+        },
+        {
+          "id": "blue_coin_trade_24",
+          "name": "blue_coin_shine_24",
+          "num_id": 9999,
+          "mem_byte": 14,
+          "mem_bit": 3
+        },
+        {
+          "id": "delfino_100",
+          "name": "100 Coin Shine",
+          "num_id": 9999,
+          "mem_byte": 13,
+          "mem_bit": 3
         }
       ],
       "blue_coin_ids": [
@@ -777,7 +1128,9 @@
         {
           "id": "dolpic_ex1_1",
           "name": "Episode Shine",
-          "num_id": 90
+          "num_id": 90,
+          "mem_byte": 11,
+          "mem_bit": 2
         }
       ],
       "blue_coin_ids": [],
@@ -789,7 +1142,9 @@
         {
           "id": "dolpic_ex2_1",
           "name": "Episode Shine",
-          "num_id": 89
+          "num_id": 89,
+          "mem_byte": 11,
+          "mem_bit": 1
         }
       ],
       "blue_coin_ids": [],
@@ -801,7 +1156,9 @@
         {
           "id": "dolpic_ex3_1",
           "name": "Episode Shine",
-          "num_id": 9999
+          "num_id": 9999,
+          "mem_byte": 11,
+          "mem_bit": 4
         }
       ],
       "blue_coin_ids": [],
@@ -813,7 +1170,9 @@
         {
           "id": "dolpic_ex4_1",
           "name": "Episode Shine",
-          "num_id": 91
+          "num_id": 91,
+          "mem_byte": 11,
+          "mem_bit": 3
         }
       ],
       "blue_coin_ids": [],
@@ -830,12 +1189,16 @@
         {
           "id": "mam_ex0_1",
           "name": "Episode Shine",
-          "num_id": 20
+          "num_id": 20,
+          "mem_byte": 2,
+          "mem_bit": 4
         },
         {
           "id": "mam_ex0_2",
           "name": "Red Coin Shine",
-          "num_id": 28
+          "num_id": 28,
+          "mem_byte": 3,
+          "mem_bit": 4
         }
       ],
       "blue_coin_ids": [],
@@ -847,7 +1210,9 @@
         {
           "id": "mam_ex1_1",
           "name": "Episode Shine",
-          "num_id": 23
+          "num_id": 23,
+          "mem_byte": 2,
+          "mem_bit": 7
         }
       ],
       "blue_coin_ids": [
@@ -864,7 +1229,16 @@
         {
           "id": "mamma_secret",
           "name": "Dune Bud Secret",
-          "num_id": 29
+          "num_id": 29,
+          "mem_byte": 3,
+          "mem_bit": 5
+        },
+        {
+          "id": "mamma_100",
+          "name": "100 Coin Shine",
+          "num_id": 9999,
+          "mem_byte": 12,
+          "mem_bit": 6
         }
       ],
       "blue_coin_ids": [
@@ -904,12 +1278,23 @@
         {
           "id": "mamma1_1",
           "name": "Episode Shine",
-          "num_id": 21
+          "num_id": 21,
+          "mem_byte": 2,
+          "mem_bit": 5
         },
         {
           "id": "mamma_secret",
           "name": "Dune Bud Secret",
-          "num_id": 29
+          "num_id": 29,
+          "mem_byte": 3,
+          "mem_bit": 5
+        },
+        {
+          "id": "mamma_100",
+          "name": "100 Coin Shine",
+          "num_id": 9999,
+          "mem_byte": 12,
+          "mem_bit": 6
         }
       ],
       "blue_coin_ids": [
@@ -945,12 +1330,23 @@
         {
           "id": "mamma2_1",
           "name": "Episode Shine",
-          "num_id": 22
+          "num_id": 22,
+          "mem_byte": 2,
+          "mem_bit": 6
         },
         {
           "id": "mamma_secret",
           "name": "Dune Bud Secret",
-          "num_id": 29
+          "num_id": 29,
+          "mem_byte": 3,
+          "mem_bit": 5
+        },
+        {
+          "id": "mamma_100",
+          "name": "100 Coin Shine",
+          "num_id": 9999,
+          "mem_byte": 12,
+          "mem_bit": 6
         }
       ],
       "blue_coin_ids": [
@@ -977,7 +1373,16 @@
         {
           "id": "mamma_secret",
           "name": "Dune Bud Secret",
-          "num_id": 29
+          "num_id": 29,
+          "mem_byte": 3,
+          "mem_bit": 5
+        },
+        {
+          "id": "mamma_100",
+          "name": "100 Coin Shine",
+          "num_id": 9999,
+          "mem_byte": 12,
+          "mem_bit": 6
         }
       ],
       "blue_coin_ids": [
@@ -1018,12 +1423,23 @@
         {
           "id": "mamma4_1",
           "name": "Episode Shine",
-          "num_id": 24
+          "num_id": 24,
+          "mem_byte": 3,
+          "mem_bit": 0
         },
         {
           "id": "mamma_secret",
           "name": "Dune Bud Secret",
-          "num_id": 29
+          "num_id": 29,
+          "mem_byte": 3,
+          "mem_bit": 5
+        },
+        {
+          "id": "mamma_100",
+          "name": "100 Coin Shine",
+          "num_id": 9999,
+          "mem_byte": 12,
+          "mem_bit": 6
         }
       ],
       "blue_coin_ids": [
@@ -1059,12 +1475,23 @@
         {
           "id": "mamma5_1",
           "name": "Episode Shine",
-          "num_id": 25
+          "num_id": 25,
+          "mem_byte": 3,
+          "mem_bit": 1
         },
         {
           "id": "mamma_secret",
           "name": "Dune Bud Secret",
-          "num_id": 29
+          "num_id": 29,
+          "mem_byte": 3,
+          "mem_bit": 5
+        },
+        {
+          "id": "mamma_100",
+          "name": "100 Coin Shine",
+          "num_id": 9999,
+          "mem_byte": 12,
+          "mem_bit": 6
         }
       ],
       "blue_coin_ids": [
@@ -1102,12 +1529,23 @@
         {
           "id": "mamma6_1",
           "name": "Episode Shine",
-          "num_id": 26
+          "num_id": 26,
+          "mem_byte": 3,
+          "mem_bit": 2
         },
         {
           "id": "mamma_secret",
           "name": "Dune Bud Secret",
-          "num_id": 29
+          "num_id": 29,
+          "mem_byte": 3,
+          "mem_bit": 5
+        },
+        {
+          "id": "mamma_100",
+          "name": "100 Coin Shine",
+          "num_id": 9999,
+          "mem_byte": 12,
+          "mem_bit": 6
         }
       ],
       "blue_coin_ids": [
@@ -1143,12 +1581,23 @@
         {
           "id": "mamma7_1",
           "name": "Episode Shine",
-          "num_id": 27
+          "num_id": 27,
+          "mem_byte": 3,
+          "mem_bit": 3
         },
         {
           "id": "mamma_secret",
           "name": "Dune Bud Secret",
-          "num_id": 29
+          "num_id": 29,
+          "mem_byte": 3,
+          "mem_bit": 5
+        },
+        {
+          "id": "mamma_100",
+          "name": "100 Coin Shine",
+          "num_id": 9999,
+          "mem_byte": 12,
+          "mem_bit": 6
         }
       ],
       "blue_coin_ids": [
@@ -1184,12 +1633,23 @@
         {
           "id": "mare0_1",
           "name": "Episode Shine",
-          "num_id": 50
+          "num_id": 50,
+          "mem_byte": 6,
+          "mem_bit": 2
         },
         {
           "id": "mare_secret",
           "name": "Golden Bird Secret",
-          "num_id": 59
+          "num_id": 59,
+          "mem_byte": 7,
+          "mem_bit": 3
+        },
+        {
+          "id": "mare_100",
+          "name": "100 Coin Shine",
+          "num_id": 9999,
+          "mem_byte": 13,
+          "mem_bit": 1
         }
       ],
       "blue_coin_ids": [
@@ -1222,12 +1682,23 @@
         {
           "id": "mare1_1",
           "name": "Episode Shine",
-          "num_id": 51
+          "num_id": 51,
+          "mem_byte": 6,
+          "mem_bit": 3
         },
         {
           "id": "mare_secret",
           "name": "Golden Bird Secret",
-          "num_id": 59
+          "num_id": 59,
+          "mem_byte": 7,
+          "mem_bit": 3
+        },
+        {
+          "id": "mare_100",
+          "name": "100 Coin Shine",
+          "num_id": 9999,
+          "mem_byte": 13,
+          "mem_bit": 1
         }
       ],
       "blue_coin_ids": [
@@ -1276,7 +1747,16 @@
         {
           "id": "mare_secret",
           "name": "Golden Bird Secret",
-          "num_id": 59
+          "num_id": 59,
+          "mem_byte": 7,
+          "mem_bit": 3
+        },
+        {
+          "id": "mare_100",
+          "name": "100 Coin Shine",
+          "num_id": 9999,
+          "mem_byte": 13,
+          "mem_bit": 1
         }
       ],
       "blue_coin_ids": [
@@ -1318,12 +1798,23 @@
         {
           "id": "mare4_1",
           "name": "Episode Shine",
-          "num_id": 54
+          "num_id": 54,
+          "mem_byte": 6,
+          "mem_bit": 6
         },
         {
           "id": "mare_secret",
           "name": "Golden Bird Secret",
-          "num_id": 59
+          "num_id": 59,
+          "mem_byte": 7,
+          "mem_bit": 3
+        },
+        {
+          "id": "mare_100",
+          "name": "100 Coin Shine",
+          "num_id": 9999,
+          "mem_byte": 13,
+          "mem_bit": 1
         }
       ],
       "blue_coin_ids": [
@@ -1360,7 +1851,16 @@
         {
           "id": "mare_secret",
           "name": "Golden Bird Secret",
-          "num_id": 59
+          "num_id": 59,
+          "mem_byte": 7,
+          "mem_bit": 3
+        },
+        {
+          "id": "mare_100",
+          "name": "100 Coin Shine",
+          "num_id": 9999,
+          "mem_byte": 13,
+          "mem_bit": 1
         }
       ],
       "blue_coin_ids": [
@@ -1399,17 +1899,28 @@
       ]
     },
     "mare6": {
-      "name": "Noki Bay: Episode 7: Shadow Mario on the Loose",
+      "name": "Noki Bay: Episode 7: Hold it, Shadow Mario!",
       "shines_available": [
         {
           "id": "mare6_1",
           "name": "Episode Shine",
-          "num_id": 56
+          "num_id": 56,
+          "mem_byte": 7,
+          "mem_bit": 0
         },
         {
           "id": "mare_secret",
           "name": "Golden Bird Secret",
-          "num_id": 59
+          "num_id": 59,
+          "mem_byte": 7,
+          "mem_bit": 3
+        },
+        {
+          "id": "mare_100",
+          "name": "100 Coin Shine",
+          "num_id": 9999,
+          "mem_byte": 13,
+          "mem_bit": 1
         }
       ],
       "blue_coin_ids": [
@@ -1448,7 +1959,16 @@
         {
           "id": "mare_secret",
           "name": "Golden Bird Secret",
-          "num_id": 59
+          "num_id": 59,
+          "mem_byte": 7,
+          "mem_bit": 3
+        },
+        {
+          "id": "mare_100",
+          "name": "100 Coin Shine",
+          "num_id": 9999,
+          "mem_byte": 13,
+          "mem_bit": 1
         }
       ],
       "blue_coin_ids": [
@@ -1492,7 +2012,16 @@
         {
           "id": "mareBoss_1",
           "name": "Episode Shine",
-          "num_id": 53
+          "num_id": 53,
+          "mem_byte": 6,
+          "mem_bit": 5
+        },
+        {
+          "id": "mare_100",
+          "name": "100 Coin Shine",
+          "num_id": 9999,
+          "mem_byte": 13,
+          "mem_bit": 1
         }
       ],
       "blue_coin_ids": [
@@ -1509,7 +2038,16 @@
         {
           "id": "mareUndersea_1",
           "name": "Episode Shine",
-          "num_id": 57
+          "num_id": 57,
+          "mem_byte": 7,
+          "mem_bit": 1
+        },
+        {
+          "id": "mare_100",
+          "name": "100 Coin Shine",
+          "num_id": 9999,
+          "mem_byte": 13,
+          "mem_bit": 1
         }
       ],
       "blue_coin_ids": [
@@ -1526,7 +2064,9 @@
         {
           "id": "mare_ex0_1",
           "name": "Episode Shine",
-          "num_id": 52
+          "num_id": 52,
+          "mem_byte": 6,
+          "mem_bit": 4
         }
       ],
       "blue_coin_ids": [],
@@ -1538,7 +2078,16 @@
         {
           "id": "monte0_1",
           "name": "Episode Shine",
-          "num_id": 9999
+          "num_id": 9999,
+          "mem_byte": 7,
+          "mem_bit": 4
+        },
+        {
+          "id": "monte_100",
+          "name": "100 Coin Shine",
+          "num_id": 9999,
+          "mem_byte": 13,
+          "mem_bit": 2
         }
       ],
       "blue_coin_ids": [
@@ -1565,7 +2114,16 @@
         {
           "id": "monte1_1",
           "name": "Episode Shine",
-          "num_id": 61
+          "num_id": 61,
+          "mem_byte": 7,
+          "mem_bit": 5
+        },
+        {
+          "id": "monte_100",
+          "name": "100 Coin Shine",
+          "num_id": 9999,
+          "mem_byte": 13,
+          "mem_bit": 2
         }
       ],
       "blue_coin_ids": [
@@ -1591,7 +2149,16 @@
         {
           "id": "monte2_1",
           "name": "Episode Shine",
-          "num_id": 9999
+          "num_id": 9999,
+          "mem_byte": 7,
+          "mem_bit": 6
+        },
+        {
+          "id": "monte_100",
+          "name": "100 Coin Shine",
+          "num_id": 9999,
+          "mem_byte": 13,
+          "mem_bit": 2
         }
       ],
       "blue_coin_ids": [
@@ -1621,7 +2188,16 @@
         {
           "id": "monte3_1",
           "name": "Episode Shine",
-          "num_id": 9999
+          "num_id": 9999,
+          "mem_byte": 7,
+          "mem_bit": 7
+        },
+        {
+          "id": "monte_100",
+          "name": "100 Coin Shine",
+          "num_id": 9999,
+          "mem_byte": 13,
+          "mem_bit": 2
         }
       ],
       "blue_coin_ids": [
@@ -1652,6 +2228,13 @@
     "monte4": {
       "name": "Pianta Village: Episode 5: Secret of the Village Underside",
       "shines_available": [
+        {
+          "id": "monte_100",
+          "name": "100 Coin Shine",
+          "num_id": 9999,
+          "mem_byte": 13,
+          "mem_bit": 2
+        }
       ],
       "blue_coin_ids": [
         "420b4",
@@ -1685,7 +2268,16 @@
         {
           "id": "monte5_1",
           "name": "Episode Shine",
-          "num_id": 9999
+          "num_id": 9999,
+          "mem_byte": 8,
+          "mem_bit": 1
+        },
+        {
+          "id": "monte_100",
+          "name": "100 Coin Shine",
+          "num_id": 9999,
+          "mem_byte": 13,
+          "mem_bit": 2
         }
       ],
       "blue_coin_ids": [
@@ -1711,7 +2303,16 @@
         {
           "id": "monte6_1",
           "name": "Episode Shine",
-          "num_id": 9999
+          "num_id": 9999,
+          "mem_byte": 8,
+          "mem_bit": 2
+        },
+        {
+          "id": "monte_100",
+          "name": "100 Coin Shine",
+          "num_id": 9999,
+          "mem_byte": 13,
+          "mem_bit": 2
         }
       ],
       "blue_coin_ids": [
@@ -1738,12 +2339,23 @@
         {
           "id": "monte7_1",
           "name": "Episode Shine",
-          "num_id": 9999
+          "num_id": 67,
+          "mem_byte": 8,
+          "mem_bit": 3
         },
         {
           "id": "monte_secret",
           "name": "Spray the Sun Secret",
-          "num_id": 69
+          "num_id": 69,
+          "mem_byte": 8,
+          "mem_bit": 5
+        },
+        {
+          "id": "monte_100",
+          "name": "100 Coin Shine",
+          "num_id": 9999,
+          "mem_byte": 13,
+          "mem_bit": 2
         }
       ],
       "blue_coin_ids": [
@@ -1770,12 +2382,16 @@
         {
           "id": "monte_ex0_1",
           "name": "Episode Shine",
-          "num_id": 64
+          "num_id": 64,
+          "mem_byte": 8,
+          "mem_bit": 0
         },
         {
           "id": "monte_ex0_2",
           "name": "Red Coin Shine",
-          "num_id": 68
+          "num_id": 68,
+          "mem_byte": 8,
+          "mem_bit": 4
         }
       ],
       "blue_coin_ids": [],
@@ -1783,7 +2399,15 @@
     },
     "pinnaBeach0": {
       "name": "Pinna Island: Pinna Beach Episode 1: Mecha-Bowser Appears!",
-      "shines_available": [],
+      "shines_available": [
+        {
+          "id": "pinna_100",
+          "name": "100 Coin Shine",
+          "num_id": 9999,
+          "mem_byte": 12,
+          "mem_bit": 7
+        }
+      ],
       "blue_coin_ids": [
         "348b4",
         "349b5"
@@ -1798,6 +2422,13 @@
     "pinnaBeach1": {
       "name": "Pinna Island: Pinna Beach Episode 2: The Beach Cannon's Secret",
       "shines_available": [
+        {
+          "id": "pinna_100",
+          "name": "100 Coin Shine",
+          "num_id": 9999,
+          "mem_byte": 12,
+          "mem_bit": 7
+        }
       ],
       "blue_coin_ids": [
         "340b4",
@@ -1822,7 +2453,16 @@
         {
           "id": "pinnaBeach2_1",
           "name": "Episode Shine",
-          "num_id": 33
+          "num_id": 33,
+          "mem_byte": 4,
+          "mem_bit": 1
+        },
+        {
+          "id": "pinna_100",
+          "name": "100 Coin Shine",
+          "num_id": 9999,
+          "mem_byte": 12,
+          "mem_bit": 7
         }
       ],
       "blue_coin_ids": [
@@ -1834,6 +2474,13 @@
     "pinnaBeach3": {
       "name": "Pinna Island: Pinna Beach Episode 3: Red Coins of the Pirate Ships",
       "shines_available": [
+        {
+          "id": "pinna_100",
+          "name": "100 Coin Shine",
+          "num_id": 9999,
+          "mem_byte": 12,
+          "mem_bit": 7
+        }
       ],
       "blue_coin_ids": [
         "348b4",
@@ -1848,7 +2495,15 @@
     },
     "pinnaBeach4": {
       "name": "Pinna Island: Pinna Beach Episode 5: The Runaway Ferris Wheel",
-      "shines_available": [],
+      "shines_available": [
+        {
+          "id": "pinna_100",
+          "name": "100 Coin Shine",
+          "num_id": 9999,
+          "mem_byte": 12,
+          "mem_bit": 7
+        }
+      ],
       "blue_coin_ids": [
         "343b7",
         "344b0",
@@ -1864,7 +2519,15 @@
     },
     "pinnaBeach5": {
       "name": "Pinna Island: Pinna Beach Episode 6: The Yoshi-Go-Round's Secret",
-      "shines_available": [],
+      "shines_available": [
+        {
+          "id": "pinna_100",
+          "name": "100 Coin Shine",
+          "num_id": 9999,
+          "mem_byte": 12,
+          "mem_bit": 7
+        }
+      ],
       "blue_coin_ids": [
         "343b7",
         "344b0",
@@ -1880,7 +2543,15 @@
     },
     "pinnaBeach6": {
       "name": "Pinna Island: Pinna Beach Episode 7: Shadow Mario in the Park",
-      "shines_available": [],
+      "shines_available": [
+        {
+          "id": "pinna_100",
+          "name": "100 Coin Shine",
+          "num_id": 9999,
+          "mem_byte": 12,
+          "mem_bit": 7
+        }
+      ],
       "blue_coin_ids": [
         "343b7",
         "344b0",
@@ -1896,7 +2567,15 @@
     },
     "pinnaBeach7": {
       "name": "Pinna Island: Pinna Beach Episode 8: Roller Coaster Balloons",
-      "shines_available": [],
+      "shines_available": [
+        {
+          "id": "pinna_100",
+          "name": "100 Coin Shine",
+          "num_id": 9999,
+          "mem_byte": 12,
+          "mem_bit": 7
+        }
+      ],
       "blue_coin_ids": [
         "343b7",
         "344b0",
@@ -1916,7 +2595,9 @@
         {
           "id": "pinnaBoss0_1",
           "name": "Episode Shine",
-          "num_id": 37
+          "num_id": 37,
+          "mem_byte": 4,
+          "mem_bit": 5
         }
       ],
       "blue_coin_ids": [],
@@ -1936,7 +2617,15 @@
     },
     "pinnaParco0": {
       "name": "Pinna Island: Pinna Park Episode 1: Mecha-Bowser Appears!",
-      "shines_available": [],
+      "shines_available": [
+        {
+          "id": "pinna_100",
+          "name": "100 Coin Shine",
+          "num_id": 9999,
+          "mem_byte": 12,
+          "mem_bit": 7
+        }
+      ],
       "blue_coin_ids": [
         "320b0",
         "321b1",
@@ -1971,7 +2660,16 @@
         {
           "id": "pinnaParco1_1",
           "name": "Episode Shine",
-          "num_id": 32
+          "num_id": 32,
+          "mem_byte": 4,
+          "mem_bit": 0
+        },
+        {
+          "id": "pinna_100",
+          "name": "100 Coin Shine",
+          "num_id": 9999,
+          "mem_byte": 12,
+          "mem_bit": 7
         }
       ],
       "blue_coin_ids": [
@@ -2003,7 +2701,16 @@
         {
           "id": "pinnaParco2_1",
           "name": "Episode Shine",
-          "num_id": 34
+          "num_id": 34,
+          "mem_byte": 4,
+          "mem_bit": 2
+        },
+        {
+          "id": "pinna_100",
+          "name": "100 Coin Shine",
+          "num_id": 9999,
+          "mem_byte": 12,
+          "mem_bit": 7
         }
       ],
       "blue_coin_ids": [
@@ -2032,6 +2739,13 @@
     "pinnaParco3": {
       "name": "Pinna Island: Pinna Park Episode 6: The Yoshi-Go-Round's Secret",
       "shines_available": [
+        {
+          "id": "pinna_100",
+          "name": "100 Coin Shine",
+          "num_id": 9999,
+          "mem_byte": 12,
+          "mem_bit": 7
+        }
       ],
       "blue_coin_ids": [
         "320b0",
@@ -2068,7 +2782,16 @@
         {
           "id": "pinnaParco4_1",
           "name": "Episode Shine",
-          "num_id": 36
+          "num_id": 36,
+          "mem_byte": 4,
+          "mem_bit": 4
+        },
+        {
+          "id": "pinna_100",
+          "name": "100 Coin Shine",
+          "num_id": 9999,
+          "mem_byte": 12,
+          "mem_bit": 7
         }
       ],
       "blue_coin_ids": [
@@ -2097,6 +2820,13 @@
     "pinnaParco5": {
       "name": "Pinna Island: Pinna Park Episode 8: Roller Coaster Ballons",
       "shines_available": [
+        {
+          "id": "pinna_100",
+          "name": "100 Coin Shine",
+          "num_id": 9999,
+          "mem_byte": 12,
+          "mem_bit": 7
+        }
       ],
       "blue_coin_ids": [
         "320b0",
@@ -2143,7 +2873,16 @@
         {
           "id": "pinnaParco7_1",
           "name": "Episode Shine",
-          "num_id": 30
+          "num_id": 30,
+          "mem_byte": 3,
+          "mem_bit": 6
+        },
+        {
+          "id": "pinna_100",
+          "name": "100 Coin Shine",
+          "num_id": 9999,
+          "mem_byte": 12,
+          "mem_bit": 7
         }
       ],
       "blue_coin_ids": [
@@ -2171,7 +2910,15 @@
     },
     "ricco0": {
       "name": "Ricco Harbor: Episode 1: Gooper Blooper Breaks Out: Scene 1: Before Gooper Blooper",
-      "shines_available": [],
+      "shines_available": [
+        {
+          "id": "ricco_100",
+          "name": "100 Coin Shine",
+          "num_id": 9999,
+          "mem_byte": 12,
+          "mem_bit": 5
+        }
+      ],
       "blue_coin_ids": [
         "221b5",
         "222b6",
@@ -2205,6 +2952,13 @@
     "ricco1": {
       "name": "Ricco Harbor: Episode 2: Blooper Surfing Safari",
       "shines_available": [
+        {
+          "id": "ricco_100",
+          "name": "100 Coin Shine",
+          "num_id": 9999,
+          "mem_byte": 12,
+          "mem_bit": 5
+        }
       ],
       "blue_coin_ids": [
         "221b5",
@@ -2239,7 +2993,16 @@
         {
           "id": "ricco2_1",
           "name": "Episode Shine",
-          "num_id": 12
+          "num_id": 12,
+          "mem_byte": 1,
+          "mem_bit": 4
+        },
+        {
+          "id": "ricco_100",
+          "name": "100 Coin Shine",
+          "num_id": 9999,
+          "mem_byte": 12,
+          "mem_bit": 5
         }
       ],
       "blue_coin_ids": [
@@ -2269,6 +3032,13 @@
     "ricco3": {
       "name": "Ricco Harbor: Episode 4: The Secret of Ricco Tower",
       "shines_available": [
+        {
+          "id": "ricco_100",
+          "name": "100 Coin Shine",
+          "num_id": 9999,
+          "mem_byte": 12,
+          "mem_bit": 5
+        }
       ],
       "blue_coin_ids": [
         "221b5",
@@ -2306,7 +3076,16 @@
         {
           "id": "ricco4_1",
           "name": "Episode Shine",
-          "num_id": 14
+          "num_id": 14,
+          "mem_byte": 1,
+          "mem_bit": 6
+        },
+        {
+          "id": "ricco_100",
+          "name": "100 Coin Shine",
+          "num_id": 9999,
+          "mem_byte": 12,
+          "mem_bit": 5
         }
       ],
       "blue_coin_ids": [
@@ -2340,7 +3119,16 @@
         {
           "id": "ricco5_1",
           "name": "Episode Shine",
-          "num_id": 15
+          "num_id": 15,
+          "mem_byte": 1,
+          "mem_bit": 7
+        },
+        {
+          "id": "ricco_100",
+          "name": "100 Coin Shine",
+          "num_id": 9999,
+          "mem_byte": 12,
+          "mem_bit": 5
         }
       ],
       "blue_coin_ids": [
@@ -2374,7 +3162,16 @@
         {
           "id": "ricco6_1",
           "name": "Episode Shine",
-          "num_id": 16
+          "num_id": 16,
+          "mem_byte": 2,
+          "mem_bit": 0
+        },
+        {
+          "id": "ricco_100",
+          "name": "100 Coin Shine",
+          "num_id": 9999,
+          "mem_byte": 12,
+          "mem_bit": 5
         }
       ],
       "blue_coin_ids": [
@@ -2408,7 +3205,16 @@
         {
           "id": "ricco7_1",
           "name": "Episode Shine",
-          "num_id": 17
+          "num_id": 17,
+          "mem_byte": 2,
+          "mem_bit": 1
+        },
+        {
+          "id": "ricco_100",
+          "name": "100 Coin Shine",
+          "num_id": 9999,
+          "mem_byte": 12,
+          "mem_bit": 5
         }
       ],
       "blue_coin_ids": [
@@ -2446,7 +3252,16 @@
         {
           "id": "ricco8_1",
           "name": "Episode Shine",
-          "num_id": 10
+          "num_id": 10,
+          "mem_byte": 1,
+          "mem_bit": 2
+        },
+        {
+          "id": "ricco_100",
+          "name": "100 Coin Shine",
+          "num_id": 9999,
+          "mem_byte": 12,
+          "mem_bit": 5
         }
       ],
       "blue_coin_ids": [
@@ -2480,12 +3295,16 @@
         {
           "id": "rico_ex0_1",
           "name": "Episode Shine",
-          "num_id": 11
+          "num_id": 11,
+          "mem_byte": 1,
+          "mem_bit": 3
         },
         {
           "id": "rico_ex0_2",
           "name": "Second Race Shine",
-          "num_id": 19
+          "num_id": 19,
+          "mem_byte": 2,
+          "mem_bit": 3
         }
       ],
       "blue_coin_ids": [],
@@ -2497,12 +3316,16 @@
         {
           "id": "rico_ex1_1",
           "name": "Episode Shine",
-          "num_id": 55
+          "num_id": 55,
+          "mem_byte": 6,
+          "mem_bit": 7
         },
         {
           "id": "rico_ex1_2",
           "name": "Red Coin Shine",
-          "num_id": 58
+          "num_id": 58,
+          "mem_byte": 7,
+          "mem_bit": 2
         }
       ],
       "blue_coin_ids": [],
@@ -2514,7 +3337,16 @@
         {
           "id": "sirena0_1",
           "name": "Episode Shine",
-          "num_id": 40
+          "num_id": 40,
+          "mem_byte": 5,
+          "mem_bit": 0
+        },
+        {
+          "id": "sirena_100",
+          "name": "100 Coin Shine",
+          "num_id": 9999,
+          "mem_byte": 13,
+          "mem_bit": 0
         }
       ],
       "blue_coin_ids": [
@@ -2527,6 +3359,13 @@
     "sirena1": {
       "name": "Sirena Beach: Episode 2: The Hotel Lobby's Secret",
       "shines_available": [
+        {
+          "id": "sirena_100",
+          "name": "100 Coin Shine",
+          "num_id": 9999,
+          "mem_byte": 13,
+          "mem_bit": 0
+        }
       ],
       "blue_coin_ids": [
         "387b3",
@@ -2546,6 +3385,13 @@
     "sirena2": {
       "name": "Sirena Beach: Episode 3: Mysterious Hotel Delfino",
       "shines_available": [
+        {
+          "id": "sirena_100",
+          "name": "100 Coin Shine",
+          "num_id": 9999,
+          "mem_byte": 13,
+          "mem_bit": 0
+        }
       ],
       "blue_coin_ids": [
         "387b3",
@@ -2565,6 +3411,13 @@
     "sirena3": {
       "name": "Sirena Beach: Episode 4: The Secret of Casino Delfino",
       "shines_available": [
+        {
+          "id": "sirena_100",
+          "name": "100 Coin Shine",
+          "num_id": 9999,
+          "mem_byte": 13,
+          "mem_bit": 0
+        }
       ],
       "blue_coin_ids": [
         "370b2",
@@ -2584,6 +3437,13 @@
     "sirena4": {
       "name": "Sirena Beach: Episode 5: King Boo Down Below",
       "shines_available": [
+        {
+          "id": "sirena_100",
+          "name": "100 Coin Shine",
+          "num_id": 9999,
+          "mem_byte": 13,
+          "mem_bit": 0
+        }
       ],
       "blue_coin_ids": [
         "370b2",
@@ -2606,7 +3466,16 @@
         {
           "id": "sirena5_1",
           "name": "Episode Shine",
-          "num_id": 45
+          "num_id": 45,
+          "mem_byte": 5,
+          "mem_bit": 5
+        },
+        {
+          "id": "sirena_100",
+          "name": "100 Coin Shine",
+          "num_id": 9999,
+          "mem_byte": 13,
+          "mem_bit": 0
         }
       ],
       "blue_coin_ids": [
@@ -2626,6 +3495,13 @@
     "sirena6": {
       "name": "Sirena Beach: Episode 7: Shadow Mario Checks In",
       "shines_available": [
+        {
+          "id": "sirena_100",
+          "name": "100 Coin Shine",
+          "num_id": 9999,
+          "mem_byte": 13,
+          "mem_bit": 0
+        }
       ],
       "blue_coin_ids": [
         "370b2",
@@ -2646,6 +3522,13 @@
     "sirena7": {
       "name": "Sirena Beach: Episode 8: Red Coins in the Hotel",
       "shines_available": [
+        {
+          "id": "sirena_100",
+          "name": "100 Coin Shine",
+          "num_id": 9999,
+          "mem_byte": 13,
+          "mem_bit": 0
+        }
       ],
       "blue_coin_ids": [
         "370b2",
@@ -2669,12 +3552,16 @@
         {
           "id": "sirena_ex0_1",
           "name": "Episode Shine",
-          "num_id": 43
+          "num_id": 43,
+          "mem_byte": 5,
+          "mem_bit": 3
         },
         {
           "id": "sirena_ex0_2",
           "name": "Red Coin Shine",
-          "num_id": 9999
+          "num_id": 49,
+          "mem_byte": 6,
+          "mem_bit": 1
         }
       ],
       "blue_coin_ids": [],
@@ -2686,12 +3573,16 @@
         {
           "id": "sirena_ex1_1",
           "name": "Episode Shine",
-          "num_id": 35
+          "num_id": 35,
+          "mem_byte": 4,
+          "mem_bit": 3
         },
         {
           "id": "sirena_ex1_2",
           "name": "Red Coin Shine",
-          "num_id": 9999
+          "num_id": 9999,
+          "mem_byte": 4,
+          "mem_bit": 7
         }
       ],
       "blue_coin_ids": [],

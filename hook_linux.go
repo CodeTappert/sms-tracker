@@ -97,3 +97,6 @@ func (d *DolphinHookManager) Close() {
 	// so we just reset the field.
 	d.Handle = 0
 }
+
+// ShowPopup is a no-op on Linux (no native message box). Diagnostics go to debug.log.
+func ShowPopup(title, text string) {}

@@ -79,6 +79,16 @@ Contributions are welcome! Please open an issue or submit a pull request for any
 * The project runs fully offline. No internet connection is required!
 * No data is send to any external host or server. Everything stays on YOUR machine
 
+## Troubleshooting
+
+The tracker keeps the console clean by default. If something isn't tracking correctly and you want to report a bug, run it with the `-debug` flag:
+
+```bash
+sms-tracker.exe -debug
+```
+
+This writes detailed diagnostics (hook status, detected collectibles, memory addresses, etc.) to a `debug.log` file next to the executable. Include that file when reporting an issue. Without the flag nothing is logged.
+
 ## Compilation
 
 ### Prerequisites

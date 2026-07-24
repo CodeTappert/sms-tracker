@@ -441,3 +441,49 @@ select.filled { border-color: #2ecc71; background: #1a2a1a; }
     filter: grayscale(100%);
     border-color: #e74c3c; /* Optional red border */
 }
+
+/* Blue Coin Counter Styling */
+.bc-trade-counter {
+    display: flex;
+    align-items: center;
+    background: #2a2a2a;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #444;
+    margin-top: 10px;
+    width: fit-content;
+}
+.bc-trade-label {
+    margin-right: 15px;
+    font-weight: bold;
+    color: #f39c12;
+}
+.counter-controls {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+.counter-input {
+    width: 40px;
+    background: #121212;
+    border: 1px solid #555;
+    color: #fff;
+    text-align: center;
+    border-radius: 4px;
+    padding: 4px;
+    font-family: monospace;
+}
+.btn-qty {
+    background: #444;
+    color: white;
+    border: none;
+    padding: 2px 8px;
+    cursor: pointer;
+    border-radius: 4px;
+}
+.btn-qty:hover { background: #666; }
+.btn-update-trades {
+    margin-left: 10px;
+    background: #27ae60;
+    font-size: 0.8em;
+}

@@ -1,0 +1,3457 @@
+[
+  {
+    "id": "120b0",
+    "title": "Ice cube",
+    "episode": [],
+    "episodeString": "Final plaza state (post corona mountain entry)",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/delfino-plaza-blue-coins#coin-20",
+    "memory_index": 0,
+    "stage": "Delfino Plaza"
+  },
+  {
+    "id": "121b1",
+    "title": "Turbo pillar",
+    "episode": [],
+    "episodeString": "Start (advanced logic only)/post delfino turbo unlock",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/delfino-plaza-blue-coins#coin-17",
+    "memory_index": 1,
+    "stage": "Delfino Plaza"
+  },
+  {
+    "id": "122b2",
+    "title": "Statue X",
+    "episode": [],
+    "episodeString": "Post bianco unlock",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/delfino-plaza-blue-coins#coin-4",
+    "memory_index": 2,
+    "stage": "Delfino Plaza"
+  },
+  {
+    "id": "123b3",
+    "title": "Bell tower X",
+    "episode": [],
+    "episodeString": "Post bianco unlock",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/delfino-plaza-blue-coins#coin-3",
+    "memory_index": 3,
+    "stage": "Delfino Plaza"
+  },
+  {
+    "id": "124b4",
+    "title": "Burning Pianta",
+    "episode": [],
+    "episodeString": "Start (requires goop strats)/Post gelato unlock",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/delfino-plaza-blue-coins#coin-16",
+    "memory_index": 4,
+    "stage": "Delfino Plaza"
+  },
+  {
+    "id": "125b5",
+    "title": "Shine Gate M",
+    "episode": [],
+    "episodeString": "Start",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/delfino-plaza-blue-coins#coin-10",
+    "memory_index": 5,
+    "stage": "Delfino Plaza"
+  },
+  {
+    "id": "126b6",
+    "title": "Tower M",
+    "episode": [],
+    "episodeString": "Start",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/delfino-plaza-blue-coins#coin-1",
+    "memory_index": 6,
+    "stage": "Delfino Plaza"
+  },
+  {
+    "id": "127b7",
+    "title": "Chuckster room M",
+    "episode": [],
+    "episodeString": "Start",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/delfino-plaza-blue-coins#coin-2",
+    "memory_index": 7,
+    "stage": "Delfino Plaza"
+  },
+  {
+    "id": "128b0",
+    "title": "Pineapple fruit lady",
+    "episode": [],
+    "episodeString": "Post bianco unlock/plaza reload",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/delfino-plaza-blue-coins#coin-13",
+    "memory_index": 8,
+    "stage": "Delfino Plaza"
+  },
+  {
+    "id": "129b1",
+    "title": "Durian fruit lady",
+    "episode": [],
+    "episodeString": "Post bianco unlock/plaza reload",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/delfino-plaza-blue-coins#coin-14",
+    "memory_index": 9,
+    "stage": "Delfino Plaza"
+  },
+  {
+    "id": "130b2",
+    "title": "Banana fruit lady",
+    "episode": [],
+    "episodeString": "Post bianco unlock/plaza reload",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/delfino-plaza-blue-coins#coin-12",
+    "memory_index": 10,
+    "stage": "Delfino Plaza"
+  },
+  {
+    "id": "131b3",
+    "title": "Coconut fruit lady",
+    "episode": [],
+    "episodeString": "Post bianco unlock/plaza reload",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/delfino-plaza-blue-coins#coin-15",
+    "memory_index": 11,
+    "stage": "Delfino Plaza"
+  },
+  {
+    "id": "132b4",
+    "title": "Sea sewer",
+    "episode": [],
+    "episodeString": "Start",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/delfino-plaza-blue-coins#coin-7",
+    "memory_index": 12,
+    "stage": "Delfino Plaza"
+  },
+  {
+    "id": "133b5",
+    "title": "Tower yellow goo",
+    "episode": [],
+    "episodeString": "Start (advanced logic only)/post yoshi unlock",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/delfino-plaza-blue-coins#coin-19",
+    "memory_index": 13,
+    "stage": "Delfino Plaza"
+  },
+  {
+    "id": "134b6",
+    "title": "Jail cell",
+    "episode": [],
+    "episodeString": "Start",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/delfino-plaza-blue-coins#coin-11",
+    "memory_index": 14,
+    "stage": "Delfino Plaza"
+  },
+  {
+    "id": "135b7",
+    "title": "Police yellow goo",
+    "episode": [],
+    "episodeString": "Start (advanced logic only)/post yoshi unlock",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/delfino-plaza-blue-coins#coin-18",
+    "memory_index": 15,
+    "stage": "Delfino Plaza"
+  },
+  {
+    "id": "136b0",
+    "title": "Shine Gate sewer",
+    "episode": [],
+    "episodeString": "Start",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/delfino-plaza-blue-coins#coin-8",
+    "memory_index": 16,
+    "stage": "Delfino Plaza"
+  },
+  {
+    "id": "137b1",
+    "title": "Canal sewer",
+    "episode": [],
+    "episodeString": "Start",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/delfino-plaza-blue-coins#coin-9",
+    "memory_index": 17,
+    "stage": "Delfino Plaza"
+  },
+  {
+    "id": "138b2",
+    "title": "Sirena blue bird",
+    "episode": [],
+    "episodeString": "Start",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/delfino-plaza-blue-coins#coin-5",
+    "memory_index": 18,
+    "stage": "Delfino Plaza"
+  },
+  {
+    "id": "139b3",
+    "title": "Box game blue bird",
+    "episode": [],
+    "episodeString": "Start",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/delfino-plaza-blue-coins#coin-6",
+    "memory_index": 19,
+    "stage": "Delfino Plaza"
+  },
+  {
+    "id": "170b2",
+    "title": "Windmill M",
+    "episode": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "episodeString": "1-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/bianco-hills-blue-coins#coin-11",
+    "memory_index": 0,
+    "stage": "Bianco Hills"
+  },
+  {
+    "id": "171b3",
+    "title": "Windmill pillar",
+    "episode": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "episodeString": "1-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/bianco-hills-blue-coins#coin-12",
+    "memory_index": 1,
+    "stage": "Bianco Hills"
+  },
+  {
+    "id": "172b4",
+    "title": "Towers House M",
+    "episode": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "episodeString": "1-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/bianco-hills-blue-coins#coin-2",
+    "memory_index": 2,
+    "stage": "Bianco Hills"
+  },
+  {
+    "id": "173b5",
+    "title": "Balcony",
+    "episode": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "episodeString": "1-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/bianco-hills-blue-coins#coin-3",
+    "memory_index": 3,
+    "stage": "Bianco Hills"
+  },
+  {
+    "id": "174b6",
+    "title": "Treetop",
+    "episode": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "episodeString": "3-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/bianco-hills-blue-coins#coin-17",
+    "memory_index": 4,
+    "stage": "Bianco Hills"
+  },
+  {
+    "id": "175b7",
+    "title": "Tourist",
+    "episode": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "episodeString": "3-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/bianco-hills-blue-coins#coin-14",
+    "memory_index": 5,
+    "stage": "Bianco Hills"
+  },
+  {
+    "id": "176b0",
+    "title": "Beehive",
+    "episode": [
+      8
+    ],
+    "episodeString": "8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/bianco-hills-blue-coins#coin-30",
+    "memory_index": 6,
+    "stage": "Bianco Hills"
+  },
+  {
+    "id": "177b1",
+    "title": "Wall tower pianta",
+    "episode": [
+      5,
+      6,
+      7,
+      8
+    ],
+    "episodeString": "5-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/bianco-hills-blue-coins#coin-21",
+    "memory_index": 7,
+    "stage": "Bianco Hills"
+  },
+  {
+    "id": "178b2",
+    "title": "Hillside pokey",
+    "episode": [
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "episodeString": "4-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/bianco-hills-blue-coins#coin-20",
+    "memory_index": 8,
+    "stage": "Bianco Hills"
+  },
+  {
+    "id": "179b3",
+    "title": "Petey pillar",
+    "episode": [
+      6,
+      7,
+      8
+    ],
+    "episodeString": "6-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/bianco-hills-blue-coins#coin-23",
+    "memory_index": 9,
+    "stage": "Bianco Hills"
+  },
+  {
+    "id": "180b4",
+    "title": "Right underwater",
+    "episode": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "episodeString": "1-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/bianco-hills-blue-coins#coin-13",
+    "memory_index": 10,
+    "stage": "Bianco Hills"
+  },
+  {
+    "id": "181b5",
+    "title": "Left underwater",
+    "episode": [
+      6,
+      7,
+      8
+    ],
+    "episodeString": "6-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/bianco-hills-blue-coins#coin-28",
+    "memory_index": 11,
+    "stage": "Bianco Hills"
+  },
+  {
+    "id": "182b6",
+    "title": "Blue bird",
+    "episode": [
+      6,
+      7,
+      8
+    ],
+    "episodeString": "6-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/bianco-hills-blue-coins#coin-24",
+    "memory_index": 12,
+    "stage": "Bianco Hills"
+  },
+  {
+    "id": "183b7",
+    "title": "Bridge underside",
+    "episode": [
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "episodeString": "4-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/bianco-hills-blue-coins#coin-19",
+    "memory_index": 13,
+    "stage": "Bianco Hills"
+  },
+  {
+    "id": "184b0",
+    "title": "Windmill Pokey",
+    "episode": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "episodeString": "3-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/bianco-hills-blue-coins#coin-16",
+    "memory_index": 14,
+    "stage": "Bianco Hills"
+  },
+  {
+    "id": "185b1",
+    "title": "Platforms cross",
+    "episode": [
+      5,
+      6,
+      7,
+      8
+    ],
+    "episodeString": "5-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/bianco-hills-blue-coins#coin-22",
+    "memory_index": 15,
+    "stage": "Bianco Hills"
+  },
+  {
+    "id": "186b2",
+    "title": "Wall side M",
+    "episode": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "episodeString": "1-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/bianco-hills-blue-coins#coin-6",
+    "memory_index": 16,
+    "stage": "Bianco Hills"
+  },
+  {
+    "id": "187b3",
+    "title": "Wall top M",
+    "episode": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "episodeString": "1-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/bianco-hills-blue-coins#coin-7",
+    "memory_index": 17,
+    "stage": "Bianco Hills"
+  },
+  {
+    "id": "188b4",
+    "title": "Towers house",
+    "episode": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "episodeString": "1-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/bianco-hills-blue-coins#coin-5",
+    "memory_index": 18,
+    "stage": "Bianco Hills"
+  },
+  {
+    "id": "189b5",
+    "title": "Pinwheel",
+    "episode": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "episodeString": "1-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/bianco-hills-blue-coins#coin-10",
+    "memory_index": 19,
+    "stage": "Bianco Hills"
+  },
+  {
+    "id": "190b6",
+    "title": "X behind wall",
+    "episode": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "episodeString": "1-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/bianco-hills-blue-coins#coin-9",
+    "memory_index": 20,
+    "stage": "Bianco Hills"
+  },
+  {
+    "id": "191b7",
+    "title": "River end",
+    "episode": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "episodeString": "1-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/bianco-hills-blue-coins#coin-1",
+    "memory_index": 21,
+    "stage": "Bianco Hills"
+  },
+  {
+    "id": "192b0",
+    "title": "Cliff",
+    "episode": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "episodeString": "3-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/bianco-hills-blue-coins#coin-18",
+    "memory_index": 22,
+    "stage": "Bianco Hills"
+  },
+  {
+    "id": "193b1",
+    "title": "Chuckster Momma",
+    "episode": [
+      6,
+      7,
+      8
+    ],
+    "episodeString": "6-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/bianco-hills-blue-coins#coin-25",
+    "memory_index": 23,
+    "stage": "Bianco Hills"
+  },
+  {
+    "id": "194b2",
+    "title": "Towers house O",
+    "episode": [
+      7,
+      8
+    ],
+    "episodeString": "7-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/bianco-hills-blue-coins#coin-26",
+    "memory_index": 24,
+    "stage": "Bianco Hills"
+  },
+  {
+    "id": "195b3",
+    "title": "Balcony house O",
+    "episode": [
+      7,
+      8
+    ],
+    "episodeString": "7-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/bianco-hills-blue-coins#coin-27",
+    "memory_index": 25,
+    "stage": "Bianco Hills"
+  },
+  {
+    "id": "196b4",
+    "title": "Butterfly",
+    "episode": [
+      8
+    ],
+    "episodeString": "8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/bianco-hills-blue-coins#coin-29",
+    "memory_index": 26,
+    "stage": "Bianco Hills"
+  },
+  {
+    "id": "197b5",
+    "title": " X between walls",
+    "episode": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "episodeString": "1-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/bianco-hills-blue-coins#coin-8",
+    "memory_index": 27,
+    "stage": "Bianco Hills"
+  },
+  {
+    "id": "198b6",
+    "title": "Sail platform",
+    "episode": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "episodeString": "1-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/bianco-hills-blue-coins#coin-4",
+    "memory_index": 28,
+    "stage": "Bianco Hills"
+  },
+  {
+    "id": "199b7",
+    "title": " Highest platform",
+    "episode": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "episodeString": "3-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/bianco-hills-blue-coins#coin-15",
+    "memory_index": 29,
+    "stage": "Bianco Hills"
+  },
+  {
+    "id": "220b4",
+    "title": "Butterflies",
+    "episode": [
+      8
+    ],
+    "episodeString": "8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/ricco-harbor-blue-coins#coin-29",
+    "memory_index": 0,
+    "stage": "Ricco Harbor"
+  },
+  {
+    "id": "221b5",
+    "title": "Tower wall",
+    "episode": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "episodeString": "1-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/ricco-harbor-blue-coins#coin-5",
+    "memory_index": 1,
+    "stage": "Ricco Harbor"
+  },
+  {
+    "id": "222b6",
+    "title": "Outer ship M",
+    "episode": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "episodeString": "1-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/ricco-harbor-blue-coins#coin-3",
+    "memory_index": 2,
+    "stage": "Ricco Harbor"
+  },
+  {
+    "id": "223b7",
+    "title": "Spawn building top M",
+    "episode": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "episodeString": "1-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/ricco-harbor-blue-coins#coin-2",
+    "memory_index": 3,
+    "stage": "Ricco Harbor"
+  },
+  {
+    "id": "224b0",
+    "title": "Fruit machine X",
+    "episode": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "episodeString": "1-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/ricco-harbor-blue-coins#coin-11",
+    "memory_index": 4,
+    "stage": "Ricco Harbor"
+  },
+  {
+    "id": "225b1",
+    "title": "Wall Klamber",
+    "episode": [
+      8
+    ],
+    "episodeString": "8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/ricco-harbor-blue-coins#coin-30",
+    "memory_index": 5,
+    "stage": "Ricco Harbor"
+  },
+  {
+    "id": "226b2",
+    "title": "Rooftop M",
+    "episode": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "episodeString": "1-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/ricco-harbor-blue-coins#coin-9",
+    "memory_index": 6,
+    "stage": "Ricco Harbor"
+  },
+  {
+    "id": "227b3",
+    "title": "Tower ground M",
+    "episode": [
+      1
+    ],
+    "episodeString": "1",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/ricco-harbor-blue-coins#coin-21",
+    "memory_index": 7,
+    "stage": "Ricco Harbor"
+  },
+  {
+    "id": "228b4",
+    "title": "Far ledge",
+    "episode": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "episodeString": "1-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/ricco-harbor-blue-coins#coin-18",
+    "memory_index": 8,
+    "stage": "Ricco Harbor"
+  },
+  {
+    "id": "229b5",
+    "title": "Short beam",
+    "episode": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "episodeString": "1-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/ricco-harbor-blue-coins#coin-14",
+    "memory_index": 9,
+    "stage": "Ricco Harbor"
+  },
+  {
+    "id": "230b6",
+    "title": "Tower platform",
+    "episode": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "episodeString": "1-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/ricco-harbor-blue-coins#coin-6",
+    "memory_index": 10,
+    "stage": "Ricco Harbor"
+  },
+  {
+    "id": "231b7",
+    "title": "Long beam",
+    "episode": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "episodeString": "1-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/ricco-harbor-blue-coins#coin-15",
+    "memory_index": 11,
+    "stage": "Ricco Harbor"
+  },
+  {
+    "id": "232b0",
+    "title": "Off catwalk",
+    "episode": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "episodeString": "1-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/ricco-harbor-blue-coins#coin-16",
+    "memory_index": 12,
+    "stage": "Ricco Harbor"
+  },
+  {
+    "id": "233b1",
+    "title": "Tower rocket",
+    "episode": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "episodeString": "3-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/ricco-harbor-blue-coins#coin-26",
+    "memory_index": 13,
+    "stage": "Ricco Harbor"
+  },
+  {
+    "id": "234b2",
+    "title": "Crane",
+    "episode": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "episodeString": "1-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/ricco-harbor-blue-coins#coin-17",
+    "memory_index": 14,
+    "stage": "Ricco Harbor"
+  },
+  {
+    "id": "235b3",
+    "title": "Open water",
+    "episode": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "episodeString": "1-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/ricco-harbor-blue-coins#coin-12",
+    "memory_index": 15,
+    "stage": "Ricco Harbor"
+  },
+  {
+    "id": "236b4",
+    "title": "Underground entrance",
+    "episode": [
+      2
+    ],
+    "episodeString": "2",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/ricco-harbor-blue-coins#coin-23",
+    "memory_index": 16,
+    "stage": "Ricco Harbor"
+  },
+  {
+    "id": "237b5",
+    "title": "Fountain",
+    "episode": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "episodeString": "1-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/ricco-harbor-blue-coins#coin-7",
+    "memory_index": 17,
+    "stage": "Ricco Harbor"
+  },
+  {
+    "id": "238b6",
+    "title": "Underwater",
+    "episode": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "episodeString": "1-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/ricco-harbor-blue-coins#coin-13",
+    "memory_index": 18,
+    "stage": "Ricco Harbor"
+  },
+  {
+    "id": "239b7",
+    "title": "Tower X",
+    "episode": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "episodeString": "1-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/ricco-harbor-blue-coins#coin-10",
+    "memory_index": 19,
+    "stage": "Ricco Harbor"
+  },
+  {
+    "id": "240b0",
+    "title": "Fountain M",
+    "episode": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "episodeString": "1-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/ricco-harbor-blue-coins#coin-8",
+    "memory_index": 20,
+    "stage": "Ricco Harbor"
+  },
+  {
+    "id": "241b1",
+    "title": "Spawn building side M",
+    "episode": [
+      1
+    ],
+    "episodeString": "1",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/ricco-harbor-blue-coins#coin-1",
+    "memory_index": 21,
+    "stage": "Ricco Harbor"
+  },
+  {
+    "id": "242b2",
+    "title": "High platform M",
+    "episode": [
+      8
+    ],
+    "episodeString": "8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/ricco-harbor-blue-coins#coin-19",
+    "memory_index": 22,
+    "stage": "Ricco Harbor"
+  },
+  {
+    "id": "243b3",
+    "title": "Mesh wall Klamber",
+    "episode": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "episodeString": "3-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/ricco-harbor-blue-coins#coin-25",
+    "memory_index": 23,
+    "stage": "Ricco Harbor"
+  },
+  {
+    "id": "244b4",
+    "title": "Mesh ceiling Klamber",
+    "episode": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "episodeString": "3-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/ricco-harbor-blue-coins#coin-24",
+    "memory_index": 24,
+    "stage": "Ricco Harbor"
+  },
+  {
+    "id": "245b5",
+    "title": "Fish basket",
+    "episode": [
+      8
+    ],
+    "episodeString": "8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/ricco-harbor-blue-coins#coin-28",
+    "memory_index": 25,
+    "stage": "Ricco Harbor"
+  },
+  {
+    "id": "246b6",
+    "title": "Inner ship M",
+    "episode": [
+      1
+    ],
+    "episodeString": "1",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/ricco-harbor-blue-coins#coin-20",
+    "memory_index": 26,
+    "stage": "Ricco Harbor"
+  },
+  {
+    "id": "247b7",
+    "title": "Caged Blooper",
+    "episode": [
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "episodeString": "4-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/ricco-harbor-blue-coins#coin-27",
+    "memory_index": 27,
+    "stage": "Ricco Harbor"
+  },
+  {
+    "id": "248b0",
+    "title": "Tower crate",
+    "episode": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "episodeString": "1-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/ricco-harbor-blue-coins#coin-4",
+    "memory_index": 28,
+    "stage": "Ricco Harbor"
+  },
+  {
+    "id": "249b1",
+    "title": "Yellow submarine",
+    "episode": [
+      1
+    ],
+    "episodeString": "1",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/ricco-harbor-blue-coins#coin-22",
+    "memory_index": 29,
+    "stage": "Ricco Harbor"
+  },
+  {
+    "id": "270b6",
+    "title": "Red cataquack",
+    "episode": [
+      1,
+      2,
+      4
+    ],
+    "episodeString": "1-2, 4",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/gelato-beach-blue-coins#coin-22",
+    "memory_index": 0,
+    "stage": "Gelato Beach"
+  },
+  {
+    "id": "271b7",
+    "title": "Sand Shine - Sand Cabana",
+    "episode": [
+      1,
+      2,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "episodeString": "1-2, 4-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/gelato-beach-blue-coins#coin-17",
+    "memory_index": 1,
+    "stage": "Gelato Beach"
+  },
+  {
+    "id": "272b0",
+    "title": "Sand Shine - Surf Cabana",
+    "episode": [
+      1,
+      2,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "episodeString": "1-2, 4-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/gelato-beach-blue-coins#coin-15",
+    "memory_index": 2,
+    "stage": "Gelato Beach"
+  },
+  {
+    "id": "273b1",
+    "title": "Blue Cataquack",
+    "episode": [
+      5,
+      6,
+      7,
+      8
+    ],
+    "episodeString": "5-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/gelato-beach-blue-coins#coin-24",
+    "memory_index": 3,
+    "stage": "Gelato Beach"
+  },
+  {
+    "id": "274b2",
+    "title": "Middle Sand Shine",
+    "episode": [
+      1,
+      2,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "episodeString": "1-2, 4-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/gelato-beach-blue-coins#coin-16",
+    "memory_index": 4,
+    "stage": "Gelato Beach"
+  },
+  {
+    "id": "275b3",
+    "title": "Juicer",
+    "episode": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "episodeString": "1-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/gelato-beach-blue-coins#coin-10",
+    "memory_index": 5,
+    "stage": "Gelato Beach"
+  },
+  {
+    "id": "276b4",
+    "title": "Rocket M",
+    "episode": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "episodeString": "1-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/gelato-beach-blue-coins#coin-4",
+    "memory_index": 6,
+    "stage": "Gelato Beach"
+  },
+  {
+    "id": "277b5",
+    "title": "Spawn triangle",
+    "episode": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "episodeString": "1-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/gelato-beach-blue-coins#coin-13",
+    "memory_index": 7,
+    "stage": "Gelato Beach"
+  },
+  {
+    "id": "278b6",
+    "title": "Trees triangle",
+    "episode": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "episodeString": "1-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/gelato-beach-blue-coins#coin-12",
+    "memory_index": 8,
+    "stage": "Gelato Beach"
+  },
+  {
+    "id": "279b7",
+    "title": "Yellow goo dune bud",
+    "episode": [
+      6
+    ],
+    "episodeString": "6",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/gelato-beach-blue-coins#coin-29",
+    "memory_index": 9,
+    "stage": "Gelato Beach"
+  },
+  {
+    "id": "280b0",
+    "title": "Left bird",
+    "episode": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "episodeString": "1-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/gelato-beach-blue-coins#coin-5",
+    "memory_index": 10,
+    "stage": "Gelato Beach"
+  },
+  {
+    "id": "281b1",
+    "title": "Right bird",
+    "episode": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "episodeString": "1-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/gelato-beach-blue-coins#coin-6",
+    "memory_index": 11,
+    "stage": "Gelato Beach"
+  },
+  {
+    "id": "282b2",
+    "title": "Highest rope",
+    "episode": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "episodeString": "1-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/gelato-beach-blue-coins#coin-9",
+    "memory_index": 12,
+    "stage": "Gelato Beach"
+  },
+  {
+    "id": "283b3",
+    "title": "Pole",
+    "episode": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "episodeString": "1-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/gelato-beach-blue-coins#coin-7",
+    "memory_index": 13,
+    "stage": "Gelato Beach"
+  },
+  {
+    "id": "284b4",
+    "title": "Close underwater",
+    "episode": [
+      1,
+      2,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "episodeString": "1-2, 4-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/gelato-beach-blue-coins#coin-19",
+    "memory_index": 14,
+    "stage": "Gelato Beach"
+  },
+  {
+    "id": "285b5",
+    "title": "Far underwater",
+    "episode": [
+      1,
+      2,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "episodeString": "1-2, 4-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/gelato-beach-blue-coins#coin-18",
+    "memory_index": 15,
+    "stage": "Gelato Beach"
+  },
+  {
+    "id": "286b6",
+    "title": "Blue fish",
+    "episode": [
+      1,
+      2,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "episodeString": "1-2, 4-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/gelato-beach-blue-coins#coin-20",
+    "memory_index": 16,
+    "stage": "Gelato Beach"
+  },
+  {
+    "id": "287b7",
+    "title": "Red fish",
+    "episode": [
+      1,
+      2,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "episodeString": "1-2, 4-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/gelato-beach-blue-coins#coin-21",
+    "memory_index": 17,
+    "stage": "Gelato Beach"
+  },
+  {
+    "id": "288b0",
+    "title": "Deck",
+    "episode": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "episodeString": "1-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/gelato-beach-blue-coins#coin-11",
+    "memory_index": 18,
+    "stage": "Gelato Beach"
+  },
+  {
+    "id": "289b1",
+    "title": "Swing",
+    "episode": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "episodeString": "1-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/gelato-beach-blue-coins#coin-1",
+    "memory_index": 19,
+    "stage": "Gelato Beach"
+  },
+  {
+    "id": "290b2",
+    "title": "Big tree",
+    "episode": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "episodeString": "1-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/gelato-beach-blue-coins#coin-2",
+    "memory_index": 20,
+    "stage": "Gelato Beach"
+  },
+  {
+    "id": "291b3",
+    "title": "Crevice",
+    "episode": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "episodeString": "1-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/gelato-beach-blue-coins#coin-7",
+    "memory_index": 21,
+    "stage": "Gelato Beach"
+  },
+  {
+    "id": "292b4",
+    "title": "Big Sand Shine",
+    "episode": [
+      2,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "episodeString": "2, 4-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/gelato-beach-blue-coins#coin-23",
+    "memory_index": 22,
+    "stage": "Gelato Beach"
+  },
+  {
+    "id": "293b5",
+    "title": "Sand Cabana roof",
+    "episode": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "episodeString": "1-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/gelato-beach-blue-coins#coin-2",
+    "memory_index": 23,
+    "stage": "Gelato Beach"
+  },
+  {
+    "id": "294b6",
+    "title": "Shack",
+    "episode": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "episodeString": "1-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/gelato-beach-blue-coins#coin-14",
+    "memory_index": 24,
+    "stage": "Gelato Beach"
+  },
+  {
+    "id": "295b7",
+    "title": "Beehive",
+    "episode": [
+      6
+    ],
+    "episodeString": "6",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/gelato-beach-blue-coins#coin-30",
+    "memory_index": 25,
+    "stage": "Gelato Beach"
+  },
+  {
+    "id": "296b0",
+    "title": "Fourth sand bird",
+    "episode": [
+      4
+    ],
+    "episodeString": "4",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/gelato-beach-blue-coins#coin-28",
+    "memory_index": 26,
+    "stage": "Gelato Beach"
+  },
+  {
+    "id": "297b1",
+    "title": "Third sand bird",
+    "episode": [
+      4
+    ],
+    "episodeString": "4",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/gelato-beach-blue-coins#coin-27",
+    "memory_index": 27,
+    "stage": "Gelato Beach"
+  },
+  {
+    "id": "298b2",
+    "title": "Second sand bird",
+    "episode": [
+      4
+    ],
+    "episodeString": "4",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/gelato-beach-blue-coins#coin-26",
+    "memory_index": 28,
+    "stage": "Gelato Beach"
+  },
+  {
+    "id": "299b3",
+    "title": "First sand bird",
+    "episode": [
+      4
+    ],
+    "episodeString": "4",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/gelato-beach-blue-coins#coin-25",
+    "memory_index": 29,
+    "stage": "Gelato Beach"
+  },
+  {
+    "id": "320b0",
+    "title": "Orange wall M",
+    "episode": [
+      1,
+      3,
+      5,
+      6,
+      7,
+      8
+    ],
+    "episodeString": "1, 3, 5-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/pinna-park-blue-coins#coin-14",
+    "memory_index": 0,
+    "stage": "Pinna Park"
+  },
+  {
+    "id": "321b1",
+    "title": "Sand M",
+    "episode": [
+      1,
+      3,
+      5,
+      6,
+      7,
+      8
+    ],
+    "episodeString": "1, 3, 5-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/pinna-park-blue-coins#coin-28",
+    "memory_index": 1,
+    "stage": "Pinna Park"
+  },
+  {
+    "id": "322b2",
+    "title": "Green clam",
+    "episode": [
+      1,
+      3,
+      5,
+      6,
+      7,
+      8
+    ],
+    "episodeString": "1, 3, 5-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/pinna-park-blue-coins#coin-12",
+    "memory_index": 2,
+    "stage": "Pinna Park"
+  },
+  {
+    "id": "323b3",
+    "title": "Left O",
+    "episode": [
+      1,
+      3,
+      5,
+      6,
+      7,
+      8
+    ],
+    "episodeString": "1, 3, 5-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/pinna-park-blue-coins#coin-20",
+    "memory_index": 3,
+    "stage": "Pinna Park"
+  },
+  {
+    "id": "324b4",
+    "title": "Entrance bird",
+    "episode": [
+      1,
+      3,
+      5,
+      6,
+      7,
+      8
+    ],
+    "episodeString": "1, 3, 5-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/pinna-park-blue-coins#coin-11",
+    "memory_index": 4,
+    "stage": "Pinna Park"
+  },
+  {
+    "id": "325b5",
+    "title": "Pineapple bird",
+    "episode": [
+      1,
+      3,
+      5,
+      6,
+      7,
+      8
+    ],
+    "episodeString": "1, 3, 5-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/pinna-park-blue-coins#coin-17",
+    "memory_index": 5,
+    "stage": "Pinna Park"
+  },
+  {
+    "id": "326b6",
+    "title": "Ship peak",
+    "episode": [
+      1,
+      3,
+      5,
+      6,
+      7,
+      8
+    ],
+    "episodeString": "1, 3, 5-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/pinna-park-blue-coins#coin-23",
+    "memory_index": 6,
+    "stage": "Pinna Park"
+  },
+  {
+    "id": "327b7",
+    "title": "Cage platform",
+    "episode": [
+      1,
+      3,
+      5,
+      6,
+      7,
+      8
+    ],
+    "episodeString": "1, 3, 5-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/pinna-park-blue-coins#coin-25",
+    "memory_index": 7,
+    "stage": "Pinna Park"
+  },
+  {
+    "id": "328b0",
+    "title": "Right O",
+    "episode": [
+      1,
+      3,
+      5,
+      6,
+      7,
+      8
+    ],
+    "episodeString": "1, 3, 5-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/pinna-park-blue-coins#coin-21",
+    "memory_index": 8,
+    "stage": "Pinna Park"
+  },
+  {
+    "id": "329b1",
+    "title": "White wall X",
+    "episode": [
+      1,
+      3,
+      5,
+      6,
+      7,
+      8
+    ],
+    "episodeString": "1, 3, 5-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/pinna-park-blue-coins#coin-16",
+    "memory_index": 9,
+    "stage": "Pinna Park"
+  },
+  {
+    "id": "330b2",
+    "title": "Tree X",
+    "episode": [
+      1,
+      3,
+      5,
+      6,
+      7,
+      8
+    ],
+    "episodeString": "1, 3, 5-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/pinna-park-blue-coins#coin-15",
+    "memory_index": 10,
+    "stage": "Pinna Park"
+  },
+  {
+    "id": "331b3",
+    "title": "Ferris M",
+    "episode": [
+      1,
+      3,
+      5,
+      6,
+      7,
+      8
+    ],
+    "episodeString": "1, 3, 5-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/pinna-park-blue-coins#coin-29",
+    "memory_index": 11,
+    "stage": "Pinna Park"
+  },
+  {
+    "id": "332b4",
+    "title": "Banana triangle",
+    "episode": [
+      1,
+      3,
+      5,
+      6,
+      7,
+      8
+    ],
+    "episodeString": "1, 3, 5-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/pinna-park-blue-coins#coin-19",
+    "memory_index": 12,
+    "stage": "Pinna Park"
+  },
+  {
+    "id": "333b5",
+    "title": "Ferris triangle",
+    "episode": [
+      1,
+      3,
+      5,
+      6,
+      7,
+      8
+    ],
+    "episodeString": "1, 3, 5-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/pinna-park-blue-coins#coin-18",
+    "memory_index": 13,
+    "stage": "Pinna Park"
+  },
+  {
+    "id": "334b6",
+    "title": "Stairs",
+    "episode": [
+      1,
+      3,
+      5,
+      6,
+      7,
+      8
+    ],
+    "episodeString": "1, 3, 5-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/pinna-park-blue-coins#coin-13",
+    "memory_index": 14,
+    "stage": "Pinna Park"
+  },
+  {
+    "id": "335b7",
+    "title": "Park butterfly",
+    "episode": [
+      6
+    ],
+    "episodeString": "6",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/pinna-park-blue-coins#coin-30",
+    "memory_index": 15,
+    "stage": "Pinna Park"
+  },
+  {
+    "id": "336b0",
+    "title": "Girder",
+    "episode": [
+      1,
+      3,
+      5,
+      6,
+      7,
+      8
+    ],
+    "episodeString": "1, 3, 5-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/pinna-park-blue-coins#coin-24",
+    "memory_index": 16,
+    "stage": "Pinna Park"
+  },
+  {
+    "id": "337b1",
+    "title": "Coaster ledge",
+    "episode": [
+      1,
+      3,
+      5,
+      6,
+      7,
+      8
+    ],
+    "episodeString": "1, 3, 5-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/pinna-park-blue-coins#coin-22",
+    "memory_index": 17,
+    "stage": "Pinna Park"
+  },
+  {
+    "id": "338b2",
+    "title": "Cage",
+    "episode": [
+      1,
+      3,
+      5,
+      6,
+      7,
+      8
+    ],
+    "episodeString": "1, 3, 5-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/pinna-park-blue-coins#coin-26",
+    "memory_index": 18,
+    "stage": "Pinna Park"
+  },
+  {
+    "id": "339b3",
+    "title": "Stackin Stus",
+    "episode": [
+      1,
+      3,
+      5,
+      6,
+      7,
+      8
+    ],
+    "episodeString": "1, 3, 5-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/pinna-park-blue-coins#coin-27",
+    "memory_index": 19,
+    "stage": "Pinna Park"
+  },
+  {
+    "id": "340b4",
+    "title": "Spawn basket",
+    "episode": [
+      2
+    ],
+    "episodeString": "2",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/pinna-park-blue-coins#coin-8",
+    "memory_index": 20,
+    "stage": "Pinna Park"
+  },
+  {
+    "id": "341b5",
+    "title": "Flower basket",
+    "episode": [
+      2
+    ],
+    "episodeString": "2",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/pinna-park-blue-coins#coin-7",
+    "memory_index": 21,
+    "stage": "Pinna Park"
+  },
+  {
+    "id": "342b6",
+    "title": "Gate basket",
+    "episode": [
+      2
+    ],
+    "episodeString": "2",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/pinna-park-blue-coins#coin-6",
+    "memory_index": 22,
+    "stage": "Pinna Park"
+  },
+  {
+    "id": "343b7",
+    "title": "Beach butterfly",
+    "episode": [
+      5,
+      6,
+      7,
+      8
+    ],
+    "episodeString": "5-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/pinna-park-blue-coins#coin-9",
+    "memory_index": 23,
+    "stage": "Pinna Park"
+  },
+  {
+    "id": "344b0",
+    "title": "Beach butterfly 2",
+    "episode": [
+      5,
+      6,
+      7,
+      8
+    ],
+    "episodeString": "5-8",
+    "memory_index": 24,
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/pinna-park-blue-coins#coin-10",
+    "stage": "Pinna Park"
+  },
+  {
+    "id": "345b1",
+    "title": "Rock basket",
+    "episode": [
+      2
+    ],
+    "episodeString": "2",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/pinna-park-blue-coins#coin-5",
+    "memory_index": 25,
+    "stage": "Pinna Park"
+  },
+  {
+    "id": "346b2",
+    "title": "Middle basket",
+    "episode": [
+      2
+    ],
+    "episodeString": "2",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/pinna-park-blue-coins#coin-4",
+    "memory_index": 26,
+    "stage": "Pinna Park"
+  },
+  {
+    "id": "347b3",
+    "title": "Sunflower basket",
+    "episode": [
+      2
+    ],
+    "episodeString": "2",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/pinna-park-blue-coins#coin-3",
+    "memory_index": 27,
+    "stage": "Pinna Park"
+  },
+  {
+    "id": "348b4",
+    "title": "Tree sand shine",
+    "episode": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "episodeString": "1-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/pinna-park-blue-coins#coin-1",
+    "memory_index": 28,
+    "stage": "Pinna Park"
+  },
+  {
+    "id": "349b5",
+    "title": "Cannon sand shine",
+    "episode": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "episodeString": "1-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/pinna-park-blue-coins#coin-2",
+    "memory_index": 29,
+    "stage": "Pinna Park"
+  },
+  {
+    "id": "370b2",
+    "title": "Sign",
+    "episode": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "episodeString": "2-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/sirena-beach-blue-coins#coin-6",
+    "memory_index": 0,
+    "stage": "Sirena Beach"
+  },
+  {
+    "id": "371b3",
+    "title": "Cabana roof",
+    "episode": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "episodeString": "2-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/sirena-beach-blue-coins#coin-2",
+    "memory_index": 1,
+    "stage": "Sirena Beach"
+  },
+  {
+    "id": "372b4",
+    "title": "Outside torch",
+    "episode": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "episodeString": "2-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/sirena-beach-blue-coins#coin-4",
+    "memory_index": 2,
+    "stage": "Sirena Beach"
+  },
+  {
+    "id": "373b5",
+    "title": "Right male noki",
+    "episode": [
+      1,
+      6
+    ],
+    "episodeString": "1, 6",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/sirena-beach-blue-coins#coin-9",
+    "memory_index": 14,
+    "stage": "Sirena Beach"
+  },
+  {
+    "id": "374b6",
+    "title": "Right female noki",
+    "episode": [
+      1,
+      6
+    ],
+    "episodeString": "1, 6",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/sirena-beach-blue-coins#coin-10",
+    "memory_index": 20,
+    "stage": "Sirena Beach"
+  },
+  {
+    "id": "375b7",
+    "title": "Hotel ledge",
+    "episode": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "episodeString": "2-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/sirena-beach-blue-coins#coin-5",
+    "memory_index": 5,
+    "stage": "Sirena Beach"
+  },
+  {
+    "id": "376b0",
+    "title": "Big light",
+    "episode": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "episodeString": "3-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/sirena-beach-blue-coins#coin-16",
+    "memory_index": 6,
+    "stage": "Sirena Beach"
+  },
+  {
+    "id": "377b1",
+    "title": "Crate",
+    "episode": [
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "episodeString": "4-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/sirena-beach-blue-coins#coin-19",
+    "memory_index": 7,
+    "stage": "Sirena Beach"
+  },
+  {
+    "id": "378b2",
+    "title": "Box hole",
+    "episode": [
+      3,
+      4,
+      5,
+      7,
+      8
+    ],
+    "episodeString": "3-5, 7-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/sirena-beach-blue-coins#coin-20",
+    "memory_index": 8,
+    "stage": "Sirena Beach"
+  },
+  {
+    "id": "379b3",
+    "title": "Glass hole",
+    "episode": [
+      3,
+      4,
+      5,
+      7,
+      8
+    ],
+    "episodeString": "3-5, 7-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/sirena-beach-blue-coins#coin-22",
+    "memory_index": 9,
+    "stage": "Sirena Beach"
+  },
+  {
+    "id": "380b4",
+    "title": "White painting",
+    "episode": [
+      3,
+      4,
+      5,
+      7,
+      8
+    ],
+    "episodeString": "3-5, 7-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/sirena-beach-blue-coins#coin-21",
+    "memory_index": 10,
+    "stage": "Sirena Beach"
+  },
+  {
+    "id": "381b5",
+    "title": "Dolphic poster",
+    "episode": [
+      3,
+      4,
+      5,
+      7,
+      8
+    ],
+    "episodeString": "3-5, 7-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/sirena-beach-blue-coins#coin-18",
+    "memory_index": 11,
+    "stage": "Sirena Beach"
+  },
+  {
+    "id": "382b6",
+    "title": "Bookshelf",
+    "episode": [
+      3,
+      4,
+      5,
+      7,
+      8
+    ],
+    "episodeString": "3-5, 7-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/sirena-beach-blue-coins#coin-17",
+    "memory_index": 12,
+    "stage": "Sirena Beach"
+  },
+  {
+    "id": "383b7",
+    "title": "Attic",
+    "episode": [
+      3,
+      4,
+      5,
+      7,
+      8
+    ],
+    "episodeString": "3-5, 7-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/sirena-beach-blue-coins#coin-23",
+    "memory_index": 13,
+    "stage": "Sirena Beach"
+  },
+  {
+    "id": "384b0",
+    "title": "Left male noki",
+    "episode": [
+      1,
+      6
+    ],
+    "episodeString": "1, 6",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/sirena-beach-blue-coins#coin-7",
+    "memory_index": 3,
+    "stage": "Sirena Beach"
+  },
+  {
+    "id": "385b1",
+    "title": "Attic Boo",
+    "episode": [
+      4,
+      5,
+      7,
+      8
+    ],
+    "episodeString": "4-5, 7-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/sirena-beach-blue-coins#coin-24",
+    "memory_index": 15,
+    "stage": "Sirena Beach"
+  },
+  {
+    "id": "386b2",
+    "title": "Flowers",
+    "episode": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "episodeString": "2-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/sirena-beach-blue-coins#coin-3",
+    "memory_index": 16,
+    "stage": "Sirena Beach"
+  },
+  {
+    "id": "387b3",
+    "title": "Ocean",
+    "episode": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "episodeString": "1-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/sirena-beach-blue-coins#coin-1",
+    "memory_index": 17,
+    "stage": "Sirena Beach"
+  },
+  {
+    "id": "388b4",
+    "title": "Outside M",
+    "episode": [
+      7,
+      8
+    ],
+    "episodeString": "7-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/sirena-beach-blue-coins#coin-11",
+    "memory_index": 18,
+    "stage": "Sirena Beach"
+  },
+  {
+    "id": "389b5",
+    "title": "2nd floor M",
+    "episode": [
+      7,
+      8
+    ],
+    "episodeString": "7-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/sirena-beach-blue-coins#coin-30",
+    "memory_index": 19,
+    "stage": "Sirena Beach"
+  },
+  {
+    "id": "390b6",
+    "title": "Left female Noki",
+    "episode": [
+      6
+    ],
+    "episodeString": "6",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/sirena-beach-blue-coins#coin-8",
+    "memory_index": 4,
+    "stage": "Sirena Beach"
+  },
+  {
+    "id": "391b7",
+    "title": "Casino M",
+    "episode": [
+      5
+    ],
+    "episodeString": "5",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/sirena-beach-blue-coins#coin-14",
+    "memory_index": 21,
+    "stage": "Sirena Beach"
+  },
+  {
+    "id": "392b0",
+    "title": "3rd floor lamp",
+    "episode": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "episodeString": "2-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/sirena-beach-blue-coins#coin-15",
+    "memory_index": 22,
+    "stage": "Sirena Beach"
+  },
+  {
+    "id": "393b1",
+    "title": "Ground floor triangle",
+    "episode": [
+      7,
+      8
+    ],
+    "episodeString": "7-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/sirena-beach-blue-coins#coin-26",
+    "memory_index": 23,
+    "stage": "Sirena Beach"
+  },
+  {
+    "id": "394b2",
+    "title": "1st floor triangle",
+    "episode": [
+      7,
+      8
+    ],
+    "episodeString": "7-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/sirena-beach-blue-coins#coin-27",
+    "memory_index": 24,
+    "stage": "Sirena Beach"
+  },
+  {
+    "id": "395b3",
+    "title": "Attic M",
+    "episode": [
+      7,
+      8
+    ],
+    "episodeString": "7-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/sirena-beach-blue-coins#coin-25",
+    "memory_index": 25,
+    "stage": "Sirena Beach"
+  },
+  {
+    "id": "396b4",
+    "title": "2nd floor X",
+    "episode": [
+      7,
+      8
+    ],
+    "episodeString": "7-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/sirena-beach-blue-coins#coin-29",
+    "memory_index": 26,
+    "stage": "Sirena Beach"
+  },
+  {
+    "id": "397b5",
+    "title": "1st floor X",
+    "episode": [
+      7,
+      8
+    ],
+    "episodeString": "7-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/sirena-beach-blue-coins#coin-28",
+    "memory_index": 27,
+    "stage": "Sirena Beach"
+  },
+  {
+    "id": "398b6",
+    "title": "Casino torch",
+    "episode": [
+      4,
+      5
+    ],
+    "episodeString": "4-5",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/sirena-beach-blue-coins#coin-12",
+    "memory_index": 28,
+    "stage": "Sirena Beach"
+  },
+  {
+    "id": "399b7",
+    "title": "Slot machine",
+    "episode": [
+      4,
+      5
+    ],
+    "episodeString": "4-5",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/sirena-beach-blue-coins#coin-13",
+    "memory_index": 29,
+    "stage": "Sirena Beach"
+  },
+  {
+    "id": "420b4",
+    "title": "Moon",
+    "episode": [
+      1,
+      3,
+      5,
+      7
+    ],
+    "episodeString": "1, 3, 5, 7",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/pianta-village-blue-coins#coin-13",
+    "memory_index": 0,
+    "stage": "Pianta Village"
+  },
+  {
+    "id": "421b5",
+    "title": "10th pianta in need",
+    "episode": [
+      6
+    ],
+    "episodeString": "6",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/pianta-village-blue-coins#coin-29",
+    "memory_index": 1,
+    "stage": "Pianta Village"
+  },
+  {
+    "id": "422b6",
+    "title": "3rd pianta in need",
+    "episode": [
+      6
+    ],
+    "episodeString": "6",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/pianta-village-blue-coins#coin-22",
+    "memory_index": 2,
+    "stage": "Pianta Village"
+  },
+  {
+    "id": "423b7",
+    "title": "5th pianta in need",
+    "episode": [
+      6
+    ],
+    "episodeString": "6",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/pianta-village-blue-coins#coin-24",
+    "memory_index": 3,
+    "stage": "Pianta Village"
+  },
+  {
+    "id": "424b0",
+    "title": "4th pianta in need",
+    "episode": [
+      6
+    ],
+    "episodeString": "6",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/pianta-village-blue-coins#coin-23",
+    "memory_index": 4,
+    "stage": "Pianta Village"
+  },
+  {
+    "id": "425b1",
+    "title": "6th pianta in need",
+    "episode": [
+      6
+    ],
+    "episodeString": "6",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/pianta-village-blue-coins#coin-25",
+    "memory_index": 5,
+    "stage": "Pianta Village"
+  },
+  {
+    "id": "426b2",
+    "title": "7th pianta in need",
+    "episode": [
+      6
+    ],
+    "episodeString": "6",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/pianta-village-blue-coins#coin-26",
+    "memory_index": 6,
+    "stage": "Pianta Village"
+  },
+  {
+    "id": "427b3",
+    "title": "9th pianta in need",
+    "episode": [
+      6
+    ],
+    "episodeString": "6",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/pianta-village-blue-coins#coin-28",
+    "memory_index": 7,
+    "stage": "Pianta Village"
+  },
+  {
+    "id": "428b4",
+    "title": "8th pianta in need",
+    "episode": [
+      6
+    ],
+    "episodeString": "6",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/pianta-village-blue-coins#coin-27",
+    "memory_index": 8,
+    "stage": "Pianta Village"
+  },
+  {
+    "id": "429b5",
+    "title": "Statue nose",
+    "episode": [
+      1,
+      3,
+      5,
+      7
+    ],
+    "episodeString": "1, 3, 5, 7",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/pianta-village-blue-coins#coin-14",
+    "memory_index": 9,
+    "stage": "Pianta Village"
+  },
+  {
+    "id": "430b6",
+    "title": "Giant M",
+    "episode": [
+      3
+    ],
+    "episodeString": "3",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/pianta-village-blue-coins#coin-17",
+    "memory_index": 10,
+    "stage": "Pianta Village"
+  },
+  {
+    "id": "431b7",
+    "title": "Sign",
+    "episode": [
+      2,
+      4,
+      6,
+      8
+    ],
+    "episodeString": "2, 4, 6, 8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/pianta-village-blue-coins#coin-15",
+    "memory_index": 11,
+    "stage": "Pianta Village"
+  },
+  {
+    "id": "432b0",
+    "title": "River end",
+    "episode": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "episodeString": "1-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/pianta-village-blue-coins#coin-4",
+    "memory_index": 12,
+    "stage": "Pianta Village"
+  },
+  {
+    "id": "433b1",
+    "title": "Grass",
+    "episode": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "episodeString": "1-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/pianta-village-blue-coins#coin-11",
+    "memory_index": 13,
+    "stage": "Pianta Village"
+  },
+  {
+    "id": "434b2",
+    "title": "Back tree",
+    "episode": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "episodeString": "1-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/pianta-village-blue-coins#coin-9",
+    "memory_index": 14,
+    "stage": "Pianta Village"
+  },
+  {
+    "id": "435b3",
+    "title": "River bridge",
+    "episode": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "episodeString": "1-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/pianta-village-blue-coins#coin-5",
+    "memory_index": 15,
+    "stage": "Pianta Village"
+  },
+  {
+    "id": "436b4",
+    "title": "Back beehive",
+    "episode": [
+      5
+    ],
+    "episodeString": "5",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/pianta-village-blue-coins#coin-20",
+    "memory_index": 16,
+    "stage": "Pianta Village"
+  },
+  {
+    "id": "437b5",
+    "title": "Front beehive",
+    "episode": [
+      5
+    ],
+    "episodeString": "5",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/pianta-village-blue-coins#coin-19",
+    "memory_index": 17,
+    "stage": "Pianta Village"
+  },
+  {
+    "id": "438b6",
+    "title": "Left tree",
+    "episode": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "episodeString": "1-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/pianta-village-blue-coins#coin-12",
+    "memory_index": 18,
+    "stage": "Pianta Village"
+  },
+  {
+    "id": "439b7",
+    "title": "Waterfall",
+    "episode": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "episodeString": "1-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/pianta-village-blue-coins#coin-6",
+    "memory_index": 19,
+    "stage": "Pianta Village"
+  },
+  {
+    "id": "440b0",
+    "title": "Butterflies",
+    "episode": [
+      5
+    ],
+    "episodeString": "5",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/pianta-village-blue-coins#coin-21",
+    "memory_index": 20,
+    "stage": "Pianta Village"
+  },
+  {
+    "id": "441b1",
+    "title": "Bird",
+    "episode": [
+      8
+    ],
+    "episodeString": "8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/pianta-village-blue-coins#coin-30",
+    "memory_index": 21,
+    "stage": "Pianta Village"
+  },
+  {
+    "id": "442b2",
+    "title": "Burning Pianta",
+    "episode": [
+      3
+    ],
+    "episodeString": "3",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/pianta-village-blue-coins#coin-18",
+    "memory_index": 22,
+    "stage": "Pianta Village"
+  },
+  {
+    "id": "443b3",
+    "title": "Wall triangle",
+    "episode": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "episodeString": "1-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/pianta-village-blue-coins#coin-7",
+    "memory_index": 23,
+    "stage": "Pianta Village"
+  },
+  {
+    "id": "444b4",
+    "title": "Hot tub triangle",
+    "episode": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "episodeString": "1-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/pianta-village-blue-coins#coin-8",
+    "memory_index": 24,
+    "stage": "Pianta Village"
+  },
+  {
+    "id": "445b5",
+    "title": "Left M",
+    "episode": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "episodeString": "1-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/pianta-village-blue-coins#coin-10",
+    "memory_index": 25,
+    "stage": "Pianta Village"
+  },
+  {
+    "id": "446b6",
+    "title": "Right M",
+    "episode": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "episodeString": "1-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/pianta-village-blue-coins#coin-3",
+    "memory_index": 26,
+    "stage": "Pianta Village"
+  },
+  {
+    "id": "447b7",
+    "title": "Spawn M",
+    "episode": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "episodeString": "1-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/pianta-village-blue-coins#coin-1",
+    "memory_index": 27,
+    "stage": "Pianta Village"
+  },
+  {
+    "id": "448b0",
+    "title": "Underside M",
+    "episode": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "episodeString": "1-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/pianta-village-blue-coins#coin-2",
+    "memory_index": 28,
+    "stage": "Pianta Village"
+  },
+  {
+    "id": "449b1",
+    "title": "FLUDD M",
+    "episode": [
+      3
+    ],
+    "episodeString": "3",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/pianta-village-blue-coins#coin-16",
+    "memory_index": 29,
+    "stage": "Pianta Village"
+  },
+  {
+    "id": "470b6",
+    "title": "Rocket alcove",
+    "episode": [
+      1,
+      2,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "episodeString": "1-2, 4-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/noki-bay-blue-coins#coin-5",
+    "memory_index": 0,
+    "stage": "Noki Bay"
+  },
+  {
+    "id": "471b7",
+    "title": "Bottom secret path",
+    "episode": [
+      2,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "episodeString": "2, 4-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/noki-bay-blue-coins#coin-10",
+    "memory_index": 1,
+    "stage": "Noki Bay"
+  },
+  {
+    "id": "472b0",
+    "title": "Top secret path M",
+    "episode": [
+      2,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "episodeString": "2, 4-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/noki-bay-blue-coins#coin-11",
+    "memory_index": 2,
+    "stage": "Noki Bay"
+  },
+  {
+    "id": "473b1",
+    "title": "Rocket",
+    "episode": [
+      1,
+      2,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "episodeString": "1-2, 4-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/noki-bay-blue-coins#coin-4",
+    "memory_index": 3,
+    "stage": "Noki Bay"
+  },
+  {
+    "id": "474b2",
+    "title": "Bottom pulley",
+    "episode": [
+      1,
+      2,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "episodeString": "1-2, 4-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/noki-bay-blue-coins#coin-6",
+    "memory_index": 4,
+    "stage": "Noki Bay"
+  },
+  {
+    "id": "475b3",
+    "title": "Top pulley",
+    "episode": [
+      1,
+      2,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "episodeString": "1-2, 4-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/noki-bay-blue-coins#coin-8",
+    "memory_index": 5,
+    "stage": "Noki Bay"
+  },
+  {
+    "id": "476b4",
+    "title": "Tall alcove",
+    "episode": [
+      1,
+      2,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "episodeString": "1-2, 4-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/noki-bay-blue-coins#coin-7",
+    "memory_index": 6,
+    "stage": "Noki Bay"
+  },
+  {
+    "id": "477b5",
+    "title": "Turbo alcove",
+    "episode": [
+      1,
+      2,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "episodeString": "1-2, 4-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/noki-bay-blue-coins#coin-9",
+    "memory_index": 7,
+    "stage": "Noki Bay"
+  },
+  {
+    "id": "478b6",
+    "title": "Shell alcove",
+    "episode": [
+      1,
+      2,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "episodeString": "1-2, 4-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/noki-bay-blue-coins#coin-15",
+    "memory_index": 8,
+    "stage": "Noki Bay"
+  },
+  {
+    "id": "479b7",
+    "title": "Top right panel",
+    "episode": [
+      1,
+      2,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "episodeString": "1-2, 4-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/noki-bay-blue-coins#coin-19",
+    "memory_index": 9,
+    "stage": "Noki Bay"
+  },
+  {
+    "id": "480b0",
+    "title": "Bottom left panel",
+    "episode": [
+      1,
+      2,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "episodeString": "1-2, 4-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/noki-bay-blue-coins#coin-20",
+    "memory_index": 10,
+    "stage": "Noki Bay"
+  },
+  {
+    "id": "481b1",
+    "title": "Top right tunnel",
+    "episode": [
+      1,
+      2,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "episodeString": "1-2, 4-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/noki-bay-blue-coins#coin-16",
+    "memory_index": 11,
+    "stage": "Noki Bay"
+  },
+  {
+    "id": "482b2",
+    "title": "Bottom right tunnel",
+    "episode": [
+      1,
+      2,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "episodeString": "1-2, 4-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/noki-bay-blue-coins#coin-24",
+    "memory_index": 12,
+    "stage": "Noki Bay"
+  },
+  {
+    "id": "483b3",
+    "title": "Bottom right alcove",
+    "episode": [
+      1,
+      2,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "episodeString": "1-2, 4-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/noki-bay-blue-coins#coin-23",
+    "memory_index": 13,
+    "stage": "Noki Bay"
+  },
+  {
+    "id": "484b4",
+    "title": "Left tunnel",
+    "episode": [
+      1,
+      2,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "episodeString": "1-2, 4-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/noki-bay-blue-coins#coin-21",
+    "memory_index": 14,
+    "stage": "Noki Bay"
+  },
+  {
+    "id": "485b5",
+    "title": "Bottom left alcove",
+    "episode": [
+      1,
+      2,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "episodeString": "1-2, 4-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/noki-bay-blue-coins#coin-22",
+    "memory_index": 15,
+    "stage": "Noki Bay"
+  },
+  {
+    "id": "486b6",
+    "title": "Bird cliff panel",
+    "episode": [
+      1,
+      2,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "episodeString": "1-2, 4-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/noki-bay-blue-coins#coin-18",
+    "memory_index": 16,
+    "stage": "Noki Bay"
+  },
+  {
+    "id": "487b7",
+    "title": "Bird cliff alcove",
+    "episode": [
+      1,
+      2,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "episodeString": "1-2, 4-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/noki-bay-blue-coins#coin-17",
+    "memory_index": 17,
+    "stage": "Noki Bay"
+  },
+  {
+    "id": "488b0",
+    "title": "Right urn",
+    "episode": [
+      2,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "episodeString": "2, 4-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/noki-bay-blue-coins#coin-12",
+    "memory_index": 18,
+    "stage": "Noki Bay"
+  },
+  {
+    "id": "489b1",
+    "title": "Left urn",
+    "episode": [
+      2,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "episodeString": "2, 4-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/noki-bay-blue-coins#coin-13",
+    "memory_index": 19,
+    "stage": "Noki Bay"
+  },
+  {
+    "id": "490b2",
+    "title": "Spawn",
+    "episode": [
+      1,
+      2,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "episodeString": "1-2, 4-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/noki-bay-blue-coins#coin-1",
+    "memory_index": 20,
+    "stage": "Noki Bay"
+  },
+  {
+    "id": "491b3",
+    "title": "Coast",
+    "episode": [
+      1,
+      2,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "episodeString": "1-2, 4-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/noki-bay-blue-coins#coin-2",
+    "memory_index": 21,
+    "stage": "Noki Bay"
+  },
+  {
+    "id": "492b4",
+    "title": "Underwater",
+    "episode": [
+      1,
+      2,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "episodeString": "1-2, 4-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/noki-bay-blue-coins#coin-3",
+    "memory_index": 22,
+    "stage": "Noki Bay"
+  },
+  {
+    "id": "493b5",
+    "title": "Top secret path",
+    "episode": [
+      1,
+      2,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "episodeString": "1-2, 4-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/noki-bay-blue-coins#coin-14",
+    "memory_index": 23,
+    "stage": "Noki Bay"
+  },
+  {
+    "id": "494b6",
+    "title": "Spawn O",
+    "episode": [
+      6,
+      7,
+      8
+    ],
+    "episodeString": "6-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/noki-bay-blue-coins#coin-25",
+    "memory_index": 24,
+    "stage": "Noki Bay"
+  },
+  {
+    "id": "495b7",
+    "title": "Deep sea front pillar",
+    "episode": [
+      4,
+      8
+    ],
+    "episodeString": "4, 8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/noki-bay-blue-coins#coin-27",
+    "memory_index": 25,
+    "stage": "Noki Bay"
+  },
+  {
+    "id": "496b0",
+    "title": "Deep sea right pillar",
+    "episode": [
+      4,
+      8
+    ],
+    "episodeString": "4, 8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/noki-bay-blue-coins#coin-28",
+    "memory_index": 26,
+    "stage": "Noki Bay"
+  },
+  {
+    "id": "497b1",
+    "title": "Deep sea close left pillar",
+    "episode": [
+      4,
+      8
+    ],
+    "episodeString": "4, 8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/noki-bay-blue-coins#coin-29",
+    "memory_index": 27,
+    "stage": "Noki Bay"
+  },
+  {
+    "id": "498b2",
+    "title": "Boathouse O",
+    "episode": [
+      6,
+      7,
+      8
+    ],
+    "episodeString": "6-8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/noki-bay-blue-coins#coin-26",
+    "memory_index": 28,
+    "stage": "Noki Bay"
+  },
+  {
+    "id": "499b3",
+    "title": "Deep sea far left pillar",
+    "episode": [
+      4,
+      8
+    ],
+    "episodeString": "4, 8",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/noki-bay-blue-coins#coin-30",
+    "memory_index": 29,
+    "stage": "Noki Bay"
+  },
+  {
+    "id": "540b4",
+    "title": "Platform",
+    "episode": [],
+    "episodeString": "Whenever you get to corona mountain",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/corona-mountain-blue-coins#coin-1",
+    "memory_index": 0,
+    "stage": "Corona Mountain"
+  },
+  {
+    "id": "541b5",
+    "title": "Back right lava",
+    "episode": [],
+    "episodeString": "Whenever you get to corona mountain",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/corona-mountain-blue-coins#coin-6",
+    "memory_index": 1,
+    "stage": "Corona Mountain"
+  },
+  {
+    "id": "542b6",
+    "title": "Left lava",
+    "episode": [],
+    "episodeString": "Whenever you get to corona mountain",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/corona-mountain-blue-coins#coin-3",
+    "memory_index": 2,
+    "stage": "Corona Mountain"
+  },
+  {
+    "id": "543b7",
+    "title": "Front lava",
+    "episode": [],
+    "episodeString": "Whenever you get to corona mountain",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/corona-mountain-blue-coins#coin-10",
+    "memory_index": 3,
+    "stage": "Corona Mountain"
+  },
+  {
+    "id": "544b0",
+    "title": "Front left lava",
+    "episode": [],
+    "episodeString": "Whenever you get to corona mountain",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/corona-mountain-blue-coins#coin-2",
+    "memory_index": 4,
+    "stage": "Corona Mountain"
+  },
+  {
+    "id": "545b1",
+    "title": "Front right lava",
+    "episode": [],
+    "episodeString": "Whenever you get to corona mountain",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/corona-mountain-blue-coins#coin-9",
+    "memory_index": 5,
+    "stage": "Corona Mountain"
+  },
+  {
+    "id": "546b2",
+    "title": "Back left lava",
+    "episode": [],
+    "episodeString": "Whenever you get to corona mountain",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/corona-mountain-blue-coins#coin-5",
+    "memory_index": 6,
+    "stage": "Corona Mountain"
+  },
+  {
+    "id": "547b3",
+    "title": "Far back left lava",
+    "episode": [],
+    "episodeString": "Whenever you get to corona mountain",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/corona-mountain-blue-coins#coin-4",
+    "memory_index": 7,
+    "stage": "Corona Mountain"
+  },
+  {
+    "id": "548b4",
+    "title": "Far back right lava",
+    "episode": [],
+    "episodeString": "Whenever you get to corona mountain",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/corona-mountain-blue-coins#coin-7",
+    "memory_index": 8,
+    "stage": "Corona Mountain"
+  },
+  {
+    "id": "549b5",
+    "title": "Right lava",
+    "episode": [],
+    "episodeString": "Whenever you get to corona mountain",
+    "mariopartylegacylink": "https://mariopartylegacy.com/guides/super-mario-sunshine/corona-mountain-blue-coins#coin-8",
+    "memory_index": 9,
+    "stage": "Corona Mountain"
+  }
+]

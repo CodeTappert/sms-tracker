@@ -28,3 +28,8 @@ sms-tracker-save.json
 
 # config
 config.json
+
+# Dev-only diagnostics (not shipped/committed)
+# debug.log is covered by *.log above
+/warpscan.go
+/shines/

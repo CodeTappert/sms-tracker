@@ -333,6 +333,13 @@ function buildRecursiveZoneRows(zoneID, chainHistory, depth, groupClass, parentI
     if (zone.shines_available?.length > 0) {
         rowHTML += `<div class="shine-container">`;
         zone.shines_available.forEach(shine => {
+
+            if (shine.id.startsWith("blue_coin_trade_")) {
+                // We still count them for stats if they are in the JSON
+                if (countStats) stats.shinesPossible.add(shine.id);
+                return;
+            }
+
             const isChecked = appState.collectedShines.has(shine.id);
             const isExcluded = appState.excludedShines.has(shine.id);
 
@@ -351,6 +358,25 @@ function buildRecursiveZoneRows(zoneID, chainHistory, depth, groupClass, parentI
                 </div>`;
         });
         rowHTML += `</div>`;
+    }
+
+    if (zoneID === "dolpic_base") {
+        // Count how many trade-ins are currently in appState
+        let currentTrades = 0;
+        for(let i=1; i<=24; i++) {
+            if(appState.collectedShines.has(`blue_coin_trade_${i}`)) currentTrades++;
+        }
+
+        rowHTML += `
+    <div class="bc-trade-counter" onclick="event.stopPropagation();">
+        <span class="bc-trade-label">💰 Blue Coin Trades:</span>
+        <div class="counter-controls">
+            <button class="btn-qty" onclick="adjustTradeValue(-1)">-</button>
+            <input type="text" id="bc-trade-input" class="counter-input" value="${currentTrades}">
+            <button class="btn-qty" onclick="adjustTradeValue(1)">+</button>
+            <button class="btn btn-update-trades" onclick="updateBlueCoinTrades()">Update</button>
+        </div>
+    </div>`;
     }
 
     if (zone.blue_coin_ids) {
@@ -1075,10 +1101,125 @@ async function fetchMemoryData() {
         }
         syncUnlockIconsVisuals(data.unlocks);
 
+        // Mirror the save's collected blue coins + shines into the UI.
+        if (appState.autoTrackEnabled) {
+            syncBlueCoinsFromMemory(data.blue_coins);
+            syncShinesFromMemory(data.shines);
+            if (typeof data.blue_coin_trades === 'number') {
+                syncBlueCoinTradesFromMemory(data.blue_coin_trades);
+            }
+        }
+
     } catch (err) {
         console.error("Memory API Error:", err);
         updateDolphinStatusUI(false);
     }
+}
+
+/**
+ * Authoritative sync: makes the UI's collected blue coins match exactly what the
+ * game save reports. Adds newly collected coins and removes ones no longer set,
+ * so switching saves is reflected correctly. Only called while auto-tracking.
+ */
+function syncBlueCoinsFromMemory(memList) {
+    const memSet = new Set(memList || []);
+    let changed = false;
+
+    // Add coins that memory reports as collected.
+    memSet.forEach(id => {
+        if (!appState.collectedBlueCoins.has(id)) {
+            appState.collectedBlueCoins.add(id);
+            document.querySelectorAll(`.bc-box[data-id="${id}"]`)
+                .forEach(el => el.classList.add('collected'));
+            changed = true;
+        }
+    });
+
+    // Remove coins memory no longer reports (authoritative mirror).
+    Array.from(appState.collectedBlueCoins).forEach(id => {
+        if (!memSet.has(id)) {
+            appState.collectedBlueCoins.delete(id);
+            document.querySelectorAll(`.bc-box[data-id="${id}"]`)
+                .forEach(el => el.classList.remove('collected'));
+            changed = true;
+        }
+    });
+
+    if (changed) updateAllStatsUI();
+}
+
+/**
+ * Authoritative sync of collected shines from save memory.
+ * Rules:
+ *  - Memory overrides exclusion: if memory says collected, the shine is shown
+ *    collected and any manual exclusion on it is cleared.
+ *  - Removal is authoritative but scoped: only shines memory itself previously
+ *    reported get un-collected when they leave the memory set (so manual entries
+ *    like blue-coin trade-ins and untracked plaza shines are never touched).
+ */
+function syncShinesFromMemory(memList) {
+    const memSet = new Set(memList || []);
+    const prev = appState.memTrackedShines || new Set();
+    const wasCoronaUnlocked = checkCoronaUnlock();
+    let changed = false;
+
+    // Memory says collected -> collected, and clear any exclusion.
+    memSet.forEach(id => {
+        if (!appState.collectedShines.has(id)) { appState.collectedShines.add(id); changed = true; }
+        if (appState.excludedShines.has(id)) { appState.excludedShines.delete(id); changed = true; }
+    });
+
+    // Authoritative removal, but only for shines memory used to report.
+    prev.forEach(id => {
+        if (!memSet.has(id) && appState.collectedShines.has(id)) {
+            appState.collectedShines.delete(id);
+            changed = true;
+        }
+    });
+
+    appState.memTrackedShines = memSet;
+    if (!changed) return;
+
+    // Corona access can change when a Shadow Mario shine flips -> full re-render.
+    const isCoronaUnlocked = checkCoronaUnlock();
+    if (wasCoronaUnlocked !== isCoronaUnlocked) {
+        if (isCoronaUnlocked) appState.collapsedElements.delete("corona-main");
+        renderTable();
+        return;
+    }
+
+    // Otherwise update the affected shine cells in place.
+    const affected = new Set([...memSet, ...prev]);
+    affected.forEach(id => {
+        document.querySelectorAll(`.shine-check[data-id="${id}"]`).forEach(el => {
+            el.classList.remove('checked', 'excluded');
+            if (appState.collectedShines.has(id)) el.classList.add('checked');
+            else if (appState.excludedShines.has(id)) el.classList.add('excluded');
+        });
+    });
+    updateAllStatsUI();
+}
+
+/**
+ * Sets the blue-coin-trade count to what the game save reports (trades are
+ * earned sequentially, so a count maps to blue_coin_trade_1..count).
+ */
+function syncBlueCoinTradesFromMemory(count) {
+    count = Math.max(0, Math.min(24, count));
+
+    let current = 0;
+    for (let i = 1; i <= 24; i++) {
+        if (appState.collectedShines.has(`blue_coin_trade_${i}`)) current++;
+    }
+    if (current === count) return;
+
+    for (let i = 1; i <= 24; i++) appState.collectedShines.delete(`blue_coin_trade_${i}`);
+    for (let i = 1; i <= count; i++) appState.collectedShines.add(`blue_coin_trade_${i}`);
+
+    const input = document.getElementById('bc-trade-input');
+    if (input) input.value = count;
+
+    updateAllStatsUI();
 }
 
 function updateDolphinStatusUI(isHooked) {
@@ -1159,3 +1300,33 @@ function calculateBranchStatsForZone(zoneID) {
     return res;
 }
 
+function updateBlueCoinTrades() {
+    const input = document.getElementById('bc-trade-input');
+    let val = parseInt(input.value, 10);
+
+    // Validation
+    if (isNaN(val)) val = 0;
+    if (val < 0) val = 0;
+    if (val > 24) val = 24;
+    input.value = val;
+
+    // 1. Remove all existing trade IDs first
+    for (let i = 1; i <= 24; i++) {
+        appState.collectedShines.delete(`blue_coin_trade_${i}`);
+    }
+
+    // 2. Add them back up to the current value
+    for (let i = 1; i <= val; i++) {
+        appState.collectedShines.add(`blue_coin_trade_${i}`);
+    }
+
+    // 3. Refresh UI
+    updateAllStatsUI();
+    console.log(`Synced ${val} Blue Coin trade-ins.`);
+}
+
+function adjustTradeValue(delta) {
+    const input = document.getElementById('bc-trade-input');
+    let current = parseInt(input.value, 10) || 0;
+    input.value = Math.max(0, Math.min(24, current + delta));
+}

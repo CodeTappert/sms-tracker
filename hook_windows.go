@@ -73,7 +73,7 @@ func findDolphinPID() uint32 {
 	)
 
 	if ret == 0 {
-		fmt.Printf("Fatal: Could not enumerate processes. Error: %v\n", err)
+		debugf("Fatal: Could not enumerate processes. Error: %v\n", err)
 		return 0
 	}
 
@@ -99,7 +99,7 @@ func findDolphinPID() uint32 {
 				// Silently skip system processes we can't touch
 				continue
 			} else if err != nil {
-				fmt.Printf("Warning: Could not open process PID %d. Error: %v\n", pid, err)
+				debugf("Warning: Could not open process PID %d. Error: %v\n", pid, err)
 				continue
 			}
 			continue
@@ -124,7 +124,6 @@ func findDolphinPID() uint32 {
 		}
 	}
 
-	fmt.Println("Dolphin.exe was not found. Ensure it is running.")
 	return 0
 }
 
